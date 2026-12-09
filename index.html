@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SENDCARTEL Climbing Shop</title>
+<meta name="claude:search" content="An online catalogue for a climbing gear shop: climbing shoes from Scarpa, So iLL, Tenaya, Black Diamond, Five Ten, Ocun, Mad Rock and more, plus chalk, crash pads, belay devices, skin care, apparel and a shoe resole service, with posted prices and anniversary deals. Shoppers filter, pick sizes, preview their order and send it as an Instagram DM. English and Thai. Styled like the shop's Instagram posts: cream paper, contour lines, black italic wordmark, red and mustard brush lettering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Anuphan:wght@400;600;700&family=Caveat+Brush&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a climbing shop's wall poster, gritty and friendly
+   IDEA   the shop's own Instagram post template: cream paper, contour lines, black italic wordmark, red brush "Line up"
+   PICTURE the shoe wall under contour lines with the giant line-up headline; the shop's own product photos in the catalogue
+   COLOUR paper #f2efe8, black #000, cartel red #a8403a, mustard #e5b93e
+   TYPE   Archivo italic black (Anuphan, upright, for Thai), Caveat Brush for script accents, Libre Caslon Display for dates
+   LAYOUT promo, nav, hero, deals strip, catalogue first; then anniversary band, resole, brand wall, visit, footer */
+:root{color-scheme:light dark;--bg:light-dark(#f2efe8,#000);--ink:light-dark(#000,#f2efe8);--soft:light-dark(#57544f,#b7b2a8);--line:light-dark(#d9d4c9,#2a2826);--card:light-dark(#fbfaf6,#141312);--red:light-dark(#a8403a,#d0645c);--mus:#e5b93e;--topo:light-dark(rgba(0,0,0,.17),rgba(242,239,232,.13))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:80px;accent-color:#a8403a;scrollbar-color:var(--soft) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Anuphan,system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--mus);color:#000}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+button,select,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px var(--mus)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.wm{font-weight:900;font-style:italic;font-stretch:88%;letter-spacing:-.03em;text-transform:uppercase}
+html[lang=th] h2.wm,html[lang=th] h3.th,html[lang=th] .perk b,html[lang=th] .visit dt,html[lang=th] .hero h1 .h1t{font-style:normal;letter-spacing:0}
+.script{font-family:"Caveat Brush",cursive;font-weight:400;text-transform:none;letter-spacing:0;font-style:normal}
+.serif{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.note{font-size:13px;color:var(--soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:transparent;border-radius:0}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.mus{background:var(--mus);border-color:var(--mus);color:#000;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+html[lang=th] .btn.mus{letter-spacing:0;font-size:16px}
+.btn.mus::after{content:"→";font-size:18px}
+.tap{display:inline-flex;align-items:center;min-height:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="main">
+
+<style>
+.promo{background:var(--mus);color:#000;padding:2px max(5vw,16px);display:flex;flex-wrap:wrap;gap:0 16px;justify-content:center;align-items:center;font-size:15px}
+.promo b{font-weight:800}
+.promo a{font-weight:700}
+@media(max-width:560px){.promo .pt{display:none}}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav .logo{font-size:26px;text-decoration:none;line-height:1;margin-right:auto;min-height:44px;display:flex;align-items:center}
+nav .links{display:flex;gap:18px}
+nav .links a{text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav .links a:hover{color:var(--red)}
+.lang{background:none;border:1.5px solid var(--ink);min-width:48px;min-height:44px;font-weight:700;cursor:pointer;border-radius:999px;padding:0 12px}
+.bagbtn{display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:0 16px;min-height:44px;font-weight:700;cursor:pointer}
+.bagbtn #count{background:var(--mus);color:#000;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+.bump{animation:bump .5s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+nav .sub{display:none;padding:0 max(3vw,8px) 2px;overflow-x:auto;scrollbar-width:none}
+nav .sub a{flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;justify-content:center;padding:0 4px;white-space:nowrap}
+@media(max-width:820px){nav .links{display:none}nav .sub{display:flex}nav .logo{font-size:22px}}
+</style>
+<div class="promo" id="promo"><b data-t="promo">1st Anniversary Sale</b><span class="pt" data-t="promoT">Up to 20% off, 2–14 Dec 2026</span><span id="left"></span><a class="tap" href="#deals" data-t="seeDeals">See the deals</a></div>
+<nav aria-label="Main">
+  <div class="bar">
+    <a class="logo wm" href="#top">Sendcartel</a>
+    <div class="links"><a href="#shop" data-t="nShop">Shop</a><a href="#deals" data-t="nDeals">Deals</a><a href="#resole" data-t="nResole">Resole</a><a href="#brands" data-t="nBrands">Brands</a><a href="#visit" data-t="nVisit">Visit</a></div>
+    <button class="lang" id="lang" lang="th" aria-label="อ่านเป็นภาษาไทย">ไทย</button>
+    <button class="bagbtn" id="openBag"><span data-t="bag">Bag</span><span id="count">0</span></button>
+  </div>
+  <div class="sub"><a href="#shop" data-t="nShop">Shop</a><a href="#deals" data-t="nDeals">Deals</a><a href="#resole" data-t="nResole">Resole</a><a href="#brands" data-t="nBrands">Brands</a><a href="#visit" data-t="nVisit">Visit</a></div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--bg)}
+.hero .wall{position:absolute;inset:0;background:url(img/wall.jpg) center 30%/cover;filter:grayscale(1) contrast(1.25) brightness(1.08);mix-blend-mode:multiply;opacity:.42}
+:root[data-theme=dark] .hero .wall{mix-blend-mode:screen;filter:grayscale(1) invert(1) contrast(1.2);opacity:.16}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .wall{mix-blend-mode:screen;filter:grayscale(1) invert(1) contrast(1.2);opacity:.16}}
+.hero svg.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .in{position:relative;text-align:center;padding:clamp(44px,7vw,96px) max(5vw,16px) clamp(36px,5vw,64px)}
+.hero .small{font-size:clamp(20px,2.4vw,28px)}
+.hero h1{margin:.1em 0 0;font-size:clamp(44px,10.5vw,148px);line-height:.9;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+html[lang=th] .hero h1{font-size:clamp(44px,9vw,120px);line-height:1.15}
+html[lang=th] .hero .lu{margin-top:.12em}
+.hero .lu{display:block;color:var(--red);font-size:clamp(70px,12vw,180px);line-height:.5;margin-top:-.16em;transform:rotate(-3deg);transform-origin:50% 50%;text-align:center}
+.hero .tagline{font-weight:800;font-style:italic;margin:clamp(30px,4vw,48px) 0 0;font-size:19px}
+.hero p.lede{max-width:34em;margin:6px auto 0;font-size:17px;font-weight:500}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.hero .sc{margin-top:24px;font-size:22px}
+.sc i{color:var(--red);font-style:normal}
+</style>
+<header class="hero" id="top">
+  <div class="wall" role="img" aria-label="The shoe wall at SENDCARTEL"></div>
+  <svg class="topo" id="topo" aria-hidden="true"></svg>
+  <div class="in">
+    <div class="small wm">Sendcartel</div>
+    <h1><span class="h1t" data-t="h1">Climbing equipment</span><span class="lu script">Line up</span></h1>
+    <p class="tagline">We don't project. We send.</p>
+    <p class="lede" data-t="heroP">Try the whole line-up on our wall at Victory Monument, then order here or by DM. Shoes, chalk, ropes, pads and more from 40 brands.</p>
+    <div class="ctas"><a class="btn solid" href="#shop" data-t="ctaShop">Shop the wall</a><a class="btn" href="#visit" data-t="ctaVisit">Visit the store</a></div>
+    <div class="sc wm" aria-hidden="true">SC<i>/</i></div>
+  </div>
+</header>
+
+<main>
+<style>
+#pd{padding-top:clamp(20px,3vw,40px)}
+.pd .back{font-weight:700}
+.pd .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:12px}
+.pd .ph{position:relative;aspect-ratio:4/5;background:var(--card);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;text-align:center}
+.pd .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pd .ph img.contain{object-fit:contain;background:#fff}
+.pd .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.pd .ph .bn{position:relative;font-size:clamp(32px,4vw,52px);line-height:.95;padding:0 16px}
+.pd .ph .cw{position:relative;display:block;color:var(--red);font-size:clamp(40px,5vw,64px);line-height:1;margin-top:6px;transform:rotate(-3deg);padding:0 12px}
+.pd .ph .badge{position:absolute;z-index:1;top:14px;left:14px;background:#a8403a;color:#f2efe8;font-weight:700;font-size:15px;padding:4px 12px;transform:rotate(-2deg)}
+.pd .info{display:flex;flex-direction:column;gap:14px}
+@media(min-width:761px){.pd .info{position:sticky;top:96px}}
+.pd .br{font-weight:700;color:var(--soft)}
+.pd h1{margin:0;font-size:clamp(36px,5vw,60px);line-height:1;font-weight:900;font-style:italic;letter-spacing:-.02em;text-wrap:balance}
+.pd .price b{font-size:28px}
+.pd .lead{font-size:17px;margin:0;max-width:36em}
+.pd ul.ex{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pd ul.ex li{border-top:1px solid var(--line);padding-top:8px}
+.pd ul.ex b{display:block;font-style:italic}
+.pd .buy{max-width:460px}
+.pd dl.spec{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);border-top:1px solid var(--ink)}
+.pd dl.spec dt,.pd dl.spec dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.pd dl.spec dt{font-weight:700;padding-right:18px;color:var(--soft)}
+.pd .acts{display:flex;flex-wrap:wrap;gap:10px}
+.pd h2{font-size:clamp(26px,3.4vw,36px);margin:clamp(36px,5vw,64px) 0 16px}
+@media(max-width:760px){.pd .grid2{grid-template-columns:minmax(0,1fr)}.pd .ph{max-width:520px}}
+</style>
+<section class="pd band" id="pd" hidden aria-live="polite"></section>
+<style>
+.strip{background:#000;color:#f2efe8;padding:16px max(5vw,16px)}
+.strip .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 20px}
+.strip .bs{grid-column:1/-1;grid-row:2}
+.strip .t{font-weight:800;font-style:italic;font-size:18px}
+html[lang=th] .strip .t{font-style:normal}
+.strip .t span{color:var(--mus)}
+.strip .bs{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start}
+.strip .bs button{background:none;border:1px solid #5a5650;color:#f2efe8;border-radius:999px;min-height:44px;padding:0 14px;cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap}
+.strip .bs button b{color:var(--mus);margin-left:6px}
+.strip a{color:var(--mus);font-weight:700}
+</style>
+<section class="strip" id="strip" aria-label="Anniversary deals"><div class="wrap">
+  <div class="t"><span data-t="stripT">Anniversary sale</span> · 2–14 Dec</div>
+  <div class="bs" id="stripBrands"></div>
+  <a class="tap" href="#brands" data-t="allDeals">All 27 brand deals</a>
+</div></section>
+
+<style>
+.vel{background:#000;color:#f2efe8;padding:clamp(44px,6vw,80px) max(5vw,20px);overflow:hidden}
+.vel .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.vel .ph{display:block;background:#fff;position:relative;padding:clamp(16px,3vw,36px);transform:rotate(-1.5deg)}
+.vel .ph img{display:block;width:100%;height:auto}
+.vel .ph .nw{position:absolute;top:-18px;right:-10px;background:var(--mus);color:#000;font-size:30px;padding:2px 14px;transform:rotate(4deg)}
+.vel h2{margin:0;font-size:clamp(52px,8vw,110px);line-height:.88;font-weight:900;font-style:italic;letter-spacing:-.03em}
+.vel h2 small{display:block;font-size:.3em;letter-spacing:0;color:var(--mus);margin-bottom:8px}
+.vel .lead{font-size:18px;max-width:34em;margin:16px 0 22px;color:#d9d4c9}
+.vel ul{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.vel li{border-top:2px solid #3a3733;padding-top:10px;font-size:15px;color:#d9d4c9}
+.vel li b{display:block;color:#f2efe8;font-style:italic;font-size:17px}
+.vel li:last-child{grid-column:1/-1}
+.vel .row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.vel .row .pr{font-size:30px;font-weight:900;margin-right:8px}
+.vel .row a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;font-weight:700;text-decoration:none;border:2px solid #f2efe8;color:#f2efe8}
+.vel .row a.pri{background:var(--mus);border-color:var(--mus);color:#000}
+@media(max-width:760px){.vel .wrap{grid-template-columns:1fr}.vel ul{grid-template-columns:1fr}.vel .ph{max-width:420px}}
+</style>
+<section class="vel" id="veloce" aria-labelledby="velH"><div class="wrap">
+  <a class="ph" href="#item-sc-veloce-v" aria-label="Scarpa Veloce V"><img src="img/p/scarpa-veloce-v.jpg" alt="Scarpa Veloce V climbing shoes in black and white" width="345" height="272"><span class="nw script" data-t="vNew">New</span></a>
+  <div>
+    <h2 id="velH"><small>Scarpa</small>Veloce V</h2>
+    <p class="lead" data-t="vLead">Same Veloce toe. A new heel, a stronger strap, and an LV for narrow feet. In store since 14 Nov.</p>
+    <ul>
+      <li><b data-t="vF1">Redesigned heel</b><span data-t="vF1d">Holds the foot tighter and hooks harder than the old Veloce.</span></li>
+      <li><b data-t="vF2">Reinforced Z-strap</b><span data-t="vF2d">Stronger, and you can trim it to fit your foot.</span></li>
+      <li><b data-t="vF3">4 mm S72 sole</b><span data-t="vF3d">Soft, grippy rubber for smearing on volumes, with sticky M50 on the rand and toe.</span></li>
+      <li><b data-t="vF4">Moderate downturn</b><span data-t="vF4d">Flexan midsole, slight asymmetry. Built for the gym, from slab to overhang.</span></li>
+      <li><b data-t="vF5">Two fits</b><span data-t="vF5d">Veloce V for regular feet, Veloce V LV for narrow, low-volume feet. Resoleable.</span></li>
+    </ul>
+    <div class="row"><span class="pr">฿6,300</span><a class="pri" href="#item-sc-veloce-v" data-t="vSee">See Veloce V</a><a href="#item-sc-veloce-v-lv" data-t="vSeeLV">See Veloce V LV</a></div>
+  </div>
+</div></section>
+
+<style>
+.how{border-bottom:1px solid var(--line);padding-block:clamp(22px,3vw,32px)}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px;counter-reset:s}
+.how li{counter-increment:s;display:flex;gap:12px;align-items:baseline;font-weight:600}
+.how li::before{content:counter(s);font-family:"Libre Caslon Display",Georgia,serif;font-size:34px;line-height:1;color:var(--red)}
+.how .row2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:14px}
+@media(max-width:760px){.how ol{grid-template-columns:1fr 1fr}}
+</style>
+<section class="how band" aria-labelledby="howH"><div class="wrap">
+  <h2 id="howH" class="wm" style="font-size:22px;margin-bottom:14px" data-t="howH">How ordering works</h2>
+  <ol><li data-t="s1">Add to bag</li><li data-t="s2">Send your order by DM</li><li data-t="s3">We confirm stock, size and price</li><li data-t="s4">Pay, then pick up or we ship</li></ol>
+  <div class="row2"><span class="note" data-t="noCharge">Nothing is charged on this website.</span><span class="note" data-t="shipNote">Shipping details: ask us in DM.</span></div>
+</div></section>
+
+<style>
+.shop .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:18px}
+.shop .head h2 .script{color:var(--red);font-size:1.2em;margin-left:.15em}
+.filters{display:flex;flex-direction:column;gap:12px;margin-bottom:22px}
+.row{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent);padding-right:32px}
+.row::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:0 16px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip.deal[aria-pressed=true]{background:var(--mus);border-color:var(--mus);color:#000}
+.fbtn{display:none}
+.more{display:flex;flex-direction:column;gap:12px}
+.fl{font-size:14px;font-weight:700;margin:0 0 -4px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tools select,.tools input{min-height:44px;border:1.5px solid var(--soft);border-radius:999px;padding:0 14px;background:var(--bg);font-size:16px}
+.tools input{width:min(100%,240px)}
+.tools .grow{flex:1}
+.clearbtn{border:0;background:none;text-decoration:underline;font-weight:700;min-height:44px;cursor:pointer;padding:0 6px}
+@media(max-width:700px){.fbtn{display:inline-flex}.more:not(.open){display:none}.tools input{width:100%}.tools select{flex:1}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .pic{text-decoration:none;color:inherit;position:relative;aspect-ratio:4/5;background:var(--bg);overflow:hidden;display:grid;place-items:center;text-align:center}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .pic img.contain{object-fit:contain;background:#fff}
+.card .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.card .pic .bn{position:relative;font-size:clamp(20px,2.4vw,28px);line-height:.95;padding:0 12px}
+.card .pic .cw{position:relative;display:block;color:var(--red);font-size:clamp(28px,3.2vw,40px);line-height:1;margin-top:4px;transform:rotate(-3deg);padding:0 8px}
+.card .badge{position:absolute;z-index:1;top:10px;left:10px;background:#a8403a;color:#f2efe8;font-weight:700;font-size:13px;padding:3px 9px;transform:rotate(-2deg);max-width:calc(100% - 20px)}
+.card .new{position:absolute;z-index:1;top:10px;right:10px;background:var(--mus);color:#000;font-weight:800;font-size:13px;padding:3px 9px;transform:rotate(2deg)}
+.card .body{padding:12px 14px 6px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .br{font-size:14px;color:var(--soft);font-weight:600}
+.card h3{margin:0;font-size:20px;line-height:1.15;font-weight:800;font-style:italic;letter-spacing:-.01em}
+.card .desc{font-size:15px;color:var(--soft);margin:0}
+.specs{display:flex;flex-wrap:wrap;gap:4px}
+.specs span{font-size:13px;border:1px solid var(--soft);padding:1px 7px;border-radius:999px;white-space:nowrap}
+.price{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;margin-top:auto;padding-top:6px}
+.price b{font-size:20px;white-space:nowrap}
+.price b.byDM{font-size:16px}
+.price s{color:var(--soft);font-size:15px;white-space:nowrap}
+.price em{font-style:normal;font-size:13px;font-weight:700;color:var(--red)}
+.buy{display:flex;gap:8px;margin-top:6px}
+.buy select{flex:1;min-height:44px;border:1.5px solid var(--soft);border-radius:0;background:var(--bg);font-size:16px;padding:0 6px}
+.buy button{flex:1;min-height:44px;border:0;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;padding:0 8px}
+.buy button.done{background:#a8403a;color:#f2efe8}
+.buy button.warn{background:var(--mus);color:#000}
+.links2{display:flex;flex-wrap:wrap;gap:0 14px;font-size:14px;color:var(--soft)}
+.fittip{font-size:13px;color:var(--soft);margin:0}
+.empty{grid-column:1/-1;text-align:center;padding:48px 16px;border:1.5px dashed var(--line)}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.card .desc,.card .fittip{display:none}.card h3{font-size:16px}.buy{flex-direction:column}.card .body{padding:10px 10px 4px}.specs span:nth-child(n+3){display:none}.card .badge~.new{display:none}.price b{font-size:17px}}
+</style>
+<section class="shop band" id="shop"><div class="wrap">
+  <div class="head">
+    <h2 class="wm"><span data-t="shopH">Shoes and gear</span> <span class="script">Line up</span></h2>
+    <p class="note" data-t="srcNote">From SENDCARTEL's Instagram posts. Where no price was posted, it says "Price by DM".</p>
+  </div>
+  <div class="filters">
+    <div class="row" id="cats" role="group" aria-label="Category"></div>
+    <div class="tools"><button class="chip fbtn" id="fbtn" aria-expanded="false" aria-controls="more"></button><span id="shown" class="note grow" role="status"></span><button class="clearbtn" id="clearAll" hidden></button></div>
+    <div class="more" id="more">
+      <p class="fl" id="finderL" data-t="finder">Shoe finder</p>
+      <div class="row" id="finder" role="group" aria-labelledby="finderL"></div>
+      <div class="tools">
+        <input id="q" type="search" autocomplete="off">
+        <select id="brandSel" aria-label="Brand"></select>
+        <select id="sort" aria-label="Sort"><option value="feat" data-t="sFeat">Newest first</option><option value="lo" data-t="sLo">Priced items first, low to high</option><option value="hi" data-t="sHi">Priced items first, high to low</option></select>
+      </div>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="fitHelp" style="margin-top:22px;max-width:60em" data-t="fitHelp">How should climbing shoes fit? Snug and secure, with no sharp pain. Sizing differs by brand, so try them on our wall or pick "Not sure, ask in DM" and tell us your street shoe size.</p>
+</div></section>
+
+<style>
+.anni{background:#000;color:#f2efe8;position:relative;overflow:hidden}
+.anni .grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.anni .top{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{display:inline-block;background:#a8403a;color:#f2efe8;font-size:clamp(26px,3.4vw,40px);padding:6px 22px 8px;transform:rotate(-2.5deg);margin:8px 0 18px}
+.anni h2{font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.02em}
+.anni h2 span{display:block;color:var(--mus)}
+@media(min-width:600px){.anni h2 span{white-space:nowrap}}
+.anni .per{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:22px}
+.anni .per .serif{font-size:clamp(30px,4vw,48px);line-height:1;white-space:nowrap}
+.anni p{color:#cfcac0;max-width:32em}
+.anni .shot{position:relative;margin:0;overflow:hidden}
+.anni .shot img{width:100%;height:auto}
+.anni .shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,rgba(0,0,0,.75));pointer-events:none}
+.anni .shot .cap{position:absolute;z-index:1;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;align-items:end;gap:10px}
+.anni .shot .cap b{font-size:20px}
+.perks{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}
+.perk{border:1px solid #3a3733;padding:16px 18px;background:#000}
+.perk b{display:block;font-size:19px;font-style:italic;margin-bottom:4px}
+.perk p{margin:0}
+@media(max-width:760px){.anni .top{grid-template-columns:minmax(0,1fr)}.anni .shot{max-width:520px}.anni .grain{opacity:.45}}
+</style>
+<section class="anni band" id="deals">
+  <svg class="grain" aria-hidden="true" preserveAspectRatio="none">
+    <defs>
+      <filter id="spray" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .26  0 0 0 0 .25  0 0 0 0 .23  0 0 0 12 -5.9"/></filter>
+      <radialGradient id="sprayFade" cx=".85" cy=".1" r=".4"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <mask id="sprayMask"><rect width="100%" height="100%" fill="url(#sprayFade)"/></mask>
+    </defs>
+    <rect width="100%" height="100%" filter="url(#spray)" mask="url(#sprayMask)"/>
+  </svg>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="wm" style="font-size:28px">Sendcartel</div>
+        <div class="tag serif" data-t="anniTag">1st Anniversary</div>
+        <h2 class="serif"><span style="display:inline;color:inherit;white-space:normal" data-t="anniH1">40 brands.</span> <span data-t="anniH2">One celebration.</span></h2>
+        <p id="anniP" data-t="anniP">One year of climbing, connecting and growing together. To say thank you, our partner brands are running deals of up to 20% off.</p>
+        <div class="per"><span class="serif">02–14 Dec 2026</span><button class="btn mus" data-deal data-t="shopDeals" id="anniBtn">Shop the deals</button></div>
+      </div>
+      <figure class="shot">
+        <img src="img/veloce-full.jpg" alt="Scarpa Veloce and Veloce WMN climbing shoes on a pocketed rock" width="900" height="1127" loading="lazy" decoding="async">
+        <figcaption class="cap"><span><b>Scarpa Veloce</b></span><span class="wm" style="font-size:22px" aria-hidden="true">SC<i style="color:#d0645c;font-style:normal">/</i></span></figcaption>
+      </figure>
+    </div>
+    <div class="perks" id="perks">
+      <div class="perk"><b data-t="luckyH">Lucky draw</b><p data-t="luckyP">Every ฿4,000 you spend gets one lucky draw ticket. Grand prize: Five Ten Samba Climbing shoes in black.</p></div>
+      <div class="perk"><b data-t="bagH">Free shoe bag</b><p data-t="bagP">Buy any climbing shoes during the celebration and get a free SENDCARTEL shoe bag.</p></div>
+      <div class="perk"><b data-t="bundleH">Crimpy + Masochist bundle</b><p data-t="bundleP">฿1,500 for the pair, down from ฿1,739.</p></div>
+    </div>
+    <p class="note" style="color:#b7b2a8;margin:14px 0 0;position:relative"><span data-t="dealNote">Each brand sets its own terms; we confirm the final price in store or by DM.</span> <a class="tap" href="#brands" style="color:var(--mus)" data-t="allDeals">All 27 brand deals</a></p>
+  </div>
+</section>
+
+<style>
+.resole{background:var(--card);border-block:1px solid var(--line)}
+.resole .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+.resole p{color:var(--soft);margin:10px 0 0}
+.rt{width:100%;border-collapse:collapse;font-size:16px}
+.rt td{padding:12px 0;border-bottom:1px solid var(--line)}
+.rt td:last-child{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rubbers{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.rubbers span{font-size:13px;border:1px solid var(--soft);padding:2px 9px;border-radius:999px}
+@media(max-width:760px){.resole .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="resole band" id="resole"><div class="wrap">
+  <div>
+    <h2 class="wm" data-t="rsH">Resole your shoes</h2>
+    <p data-t="rsP">SENDCARTEL is the official drop-off hub for Rock Bottom Resoles. Bring your shoes in, fill out the drop-off form at the counter and pay. We send shoes every Monday at noon, and resoling takes about 1–2 weeks.</p>
+    <div class="ctas" style="justify-content:flex-start"><a class="btn solid" href="https://ig.me/m/sendcartel" target="_blank" rel="noopener" id="resoleBtn" data-t="rsBtn">Book a resole by DM</a></div>
+    <p class="msg note" id="rsMsg" role="status"></p>
+  </div>
+  <div>
+    <table class="rt"><tbody>
+      <tr><td data-t="rsHalf">Half resole</td><td>฿1,200</td></tr>
+      <tr><td data-t="rsFull">Full resole</td><td>฿1,500</td></tr>
+      <tr><td data-t="rsRand">Rand repair</td><td>+฿500</td></tr>
+      <tr><td data-t="rsRatom">Ratom rubber, half or full</td><td>฿3,000</td></tr>
+    </tbody></table>
+    <div class="rubbers"><span>Vibram XS Grip 2</span><span>Vibram XS Edge</span><span>Davos Stick Plus</span><span>Davos Stick Zero</span><span>Davos Stick Evolution</span><span>Ratom</span></div>
+    <p class="note" data-t="rsNote">Choose your rubber, or let the resoler pick for you.</p>
+  </div>
+</div></section>
+
+<style>
+.brands .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:20px}
+.brands p{color:var(--soft);max-width:36em;margin:8px 0 0}
+.bw{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.bw button{background:var(--bg);border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 10px;min-height:72px;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.bw button .n{font-weight:800;font-style:italic;font-stretch:80%;text-transform:uppercase;letter-spacing:-.01em;line-height:1.1;font-size:17px}
+.bw button .d{font-size:13px;font-weight:700;color:var(--red)}
+.bw button:hover .n{color:var(--red)}
+.bw button.has::after{content:"";position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px}
+.askrow{margin-top:14px;min-height:1.6em;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+</style>
+<section class="brands band" id="brands"><div class="wrap">
+  <div class="top">
+    <div><h2 class="wm" data-t="pbH">40 brands on the wall</h2><p data-t="pbP">Anniversary deals are shown under each brand. A red dot means we list it online; tap any other brand to ask what's in store.</p></div>
+    <span class="note"><span class="dot"></span><span data-t="online">Listed online</span></span>
+  </div>
+  <div class="bw" id="bw"></div>
+  <div class="askrow" id="askrow" role="status"></div>
+</div></section>
+
+<style>
+.visit{background:#a8403a;color:#f2efe8}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,300px);gap:clamp(24px,4vw,56px);align-items:start;justify-content:space-between}
+.visit h2{font-size:clamp(36px,5vw,60px)}
+.visit dl{margin:22px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px}
+.visit dt{font-weight:800;font-style:italic}
+.visit dd{margin:0;color:#f6e6e3}
+.visit .ctas{justify-content:flex-start}
+.visit .btn{border-color:#f2efe8;color:#000;background:#f2efe8}
+.visit .btn.ghost{background:transparent;color:#f2efe8}
+.visit figure{margin:0;max-width:300px}
+.visit figure img{width:100%;height:auto}
+.visit figcaption{font-size:14px;margin-top:8px;color:#f6e6e3}
+@media(max-width:760px){.visit .wrap{grid-template-columns:minmax(0,1fr)}.visit dl{grid-template-columns:minmax(0,1fr);gap:2px}.visit dd{margin-bottom:12px}}
+</style>
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2 class="wm" data-t="vH">Come try the line-up on</h2>
+    <dl>
+      <dt data-t="vWhere">Where</dt><dd data-t="vWhereD">Victory Monument, 3rd floor, in the same building as Pranakorn Noodle. About 500 m from BTS Victory Monument: follow the skywalk between exits 3 and 4.</dd>
+      <dt data-t="vOpen">Open</dt><dd data-t="vOpenD">Wednesday to Monday, 11:00–20:00. Closed on Tuesday.</dd>
+      <dt data-t="vPark">Parking</dt><dd data-t="vParkD">Victory Hub (Soi Ratchawithi 8), ฿40 an hour, or Center One Shopping Plaza.</dd>
+      <dt data-t="vCall">Call</dt><dd><a class="tap" href="tel:+66630840875">063-084-0875</a></dd>
+    </dl>
+    <div class="ctas" style="margin-top:20px"><a class="btn" href="https://ig.me/m/sendcartel" data-t="v2B">Message @sendcartel</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=SENDCARTEL%20Victory%20Monument%20Bangkok" data-t="vMap">Open in Maps</a></div>
+  </div>
+  <figure><img src="img/p/store-wall.jpg" alt="The SENDCARTEL try-on wall in the store" width="271" height="440" loading="lazy" decoding="async"><figcaption data-t="vFig">The try-on wall: test your fit on real holds before you buy.</figcaption></figure>
+</div></section>
+</main>
+
+<style>
+footer{background:#000;color:#f2efe8}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end}
+footer .big{font-size:clamp(44px,8vw,104px);line-height:.85}
+footer p{margin:0;color:#b7b2a8;font-size:15px}
+footer .fl2{display:flex;flex-wrap:wrap;gap:0 16px}
+</style>
+<footer class="band"><div class="wrap">
+  <div class="big wm" aria-hidden="true">Sendcartel</div>
+  <div><p data-t="since">More than a store, a climbing community. Since Dec 2025.</p><p class="fl2"><a class="tap" href="https://www.instagram.com/sendcartel/">instagram.com/sendcartel</a><a class="tap" href="https://linktr.ee/sendcartel">linktr.ee/sendcartel</a></p></div>
+</div></footer>
+</div>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.bag{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--bg);z-index:50;transform:translateX(100%);transition:transform .25s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .bag{transform:none}
+.bag header{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--line);gap:12px}
+.bag header h2{font-size:28px}
+.bag header .ref{font-size:13px;color:var(--soft);font-weight:700;margin-right:auto;white-space:nowrap}
+.x{background:none;border:0;font-size:30px;width:44px;height:44px;cursor:pointer}
+.items{flex:1;overflow:auto;padding:4px 20px}
+.it{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.it .th{width:48px;height:60px;background:var(--card);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;font-weight:900;font-style:italic;font-size:12px;text-transform:uppercase;text-align:center;line-height:1}
+.it .th img{width:100%;height:100%;object-fit:cover}
+.it b{font-style:italic}
+.it .m{font-size:14px;color:var(--soft)}
+.it .rm{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;font-size:13px;color:var(--soft);cursor:pointer}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:44px;height:44px;border:1.5px solid var(--soft);background:none;cursor:pointer;font-size:18px}
+.qty span{min-width:22px;text-align:center;font-variant-numeric:tabular-nums}
+.bag .foot{padding:12px 20px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;max-height:62%;overflow:auto}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:800}
+.saved{display:flex;justify-content:space-between;font-size:15px;color:var(--red);font-weight:700}
+.how2{display:flex;gap:8px}
+.how2 label{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1.5px solid var(--soft);cursor:pointer;font-weight:600;font-size:15px}
+.how2 input{width:18px;height:18px}
+.bag .btn{width:100%}
+.msg{font-size:14px;color:var(--soft);margin:0}
+#preview{width:100%;min-height:110px;font-size:14px;line-height:1.45;border:1.5px solid var(--soft);background:var(--card);padding:8px;resize:vertical}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,calc(100% + 40px));visibility:hidden;background:var(--ink);color:var(--bg);padding:12px 18px;font-weight:700;z-index:60;transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:calc(100% - 32px)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.toast:empty{display:none}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="bag" id="bag" role="dialog" aria-modal="true" aria-labelledby="bagH" inert>
+  <header><h2 class="wm" id="bagH" data-t="yourBag">Your bag</h2><span class="ref" id="ref"></span><button class="x" id="closeBag" data-tl="closeBag" aria-label="Close bag">×</button></header>
+  <div class="items" id="items"></div>
+  <div class="foot" id="foot">
+    <div class="saved" id="savedRow" hidden><span data-t="youSave">You save</span><span id="saved"></span></div>
+    <div class="tot"><span data-t="total">Total</span><span id="total">฿0</span></div>
+    <p class="note" id="askNote" style="margin:0" hidden data-t="askNote">Items marked "Price by DM" aren't in the total. We'll quote them in DM.</p>
+    <div class="how2" role="radiogroup" aria-label="Pickup or delivery">
+      <label><input type="radio" name="get" value="pickup" id="getP" checked><span data-t="pickup">Pick up in store</span></label>
+      <label><input type="radio" name="get" value="ship" id="getS"><span data-t="ship">Ship to me</span></label>
+    </div>
+    <label class="note" for="preview" data-t="previewL">Your order message</label>
+    <textarea id="preview" readonly></textarea>
+    <button class="btn solid" id="copyBtn" data-t="copyBtn">Copy order message</button>
+    <a class="btn" id="dmBtn" href="https://ig.me/m/sendcartel" target="_blank" rel="noopener" hidden data-t="dmBtn">Open Instagram DM</a>
+    <p class="msg" id="msg" role="status"></p>
+    <p class="note" style="margin:0" data-t="bagNote">We confirm the final price, stock and size in DM before you pay.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg id="sprite" width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs></svg>
+
+<script>
+{
+/* Catalogue gathered from @sendcartel posts (newest first). p:null = no price posted. ig = post path. */
+const P=[
+ {id:'sc-veloce-v',n:'Veloce V',b:'Scarpa',c:'shoes',img:'scarpa-veloce-v',fit:'contain',p:6300,nw:1,s:{cl:'v',pr:'mod'},t:'New heel cup for a snug fit, upgraded Z-strap closure and S72 rubber.',th:'ส้นออกแบบใหม่ให้กระชับ สายรัด Z-Strap ใหม่ ยาง S72',ig:'p/DfgsaH3P56b'},
+ {id:'sc-veloce-v-lv',n:'Veloce V LV',b:'Scarpa',c:'shoes',img:'scarpa-veloce-v',fit:'contain',p:6300,nw:1,s:{cl:'v',pr:'mod',vol:'lv'},t:'Low-volume Veloce V with the same new heel cup and Z-strap.',th:'Veloce V ทรงเตี้ย ส้นใหม่และสาย Z-Strap เหมือนกัน',ig:'p/DfgsaH3P56b'},
+ {id:'si-step',n:'STEP',b:'So iLL',c:'shoes',img:'soill-step',p:3990,nw:1,s:{cl:'v',pr:'flat'},t:'Comfortable first shoe with stable support and a secure 3-strap closure. Ether Blue, Arctic Lavender, Canyon Blue.',th:'รองเท้าคู่แรก ใส่สบาย มั่นคง สายรัด 3 เส้น สี Ether Blue, Arctic Lavender, Canyon Blue',ig:'p/Dfv7sdrv-fa'},
+ {id:'ev-v6',n:'V6 (2026)',b:'Evolv',c:'shoes',p:null,nw:1,s:{cl:'v',pr:'aggr'},t:'Redesigned V6: downturn power, full-length outsole and an oversized toe patch.',th:'V6 ดีไซน์ใหม่ โค้งลง พื้นยางเต็มความยาว แผ่นยางหุ้มปลายเท้าใหญ่',ig:'p/DeiqDB2kw6R'},
+ {id:'ft-samba',n:'Samba Climbing',b:'Five Ten',c:'shoes',img:'fiveten-samba',p:7290,s:{cl:'l'},t:'Leather upper, the classic three stripes and Stealth C4 rubber. Limited sizes; no exchange or return.',th:'หนังแท้ แถบสามเส้นคลาสสิก ยาง Stealth C4 ไซซ์จำกัด ไม่รับเปลี่ยนหรือคืน',ig:'p/DdnzFnhJIfJ',ft:1},
+ {id:'oc-diamond-s',n:'Diamond S',b:'Ocun',c:'shoes',p:6950,s:{cl:'v',pr:'aggr'},t:'Bouldering shoe with a 3D concave midsole and CAT Rubber 1.5. Vegan, handmade in the Czech Republic.',th:'รองเท้าโบลเดอร์ พื้นกลางโค้ง 3D ยาง CAT 1.5 วีแกน ผลิตในเช็ก',ig:'reel/DZ9BU7XpjZ5'},
+ {id:'ls-skwama-10',n:'Skwama 10th Anniversary',b:'La Sportiva',c:'shoes',p:null,s:{cl:'v',pr:'aggr'},t:'Special purple and yellow edition for ten years of Skwama, handmade in Italy.',th:'รุ่นพิเศษครบรอบ 10 ปี สีม่วงเหลือง ผลิตที่อิตาลี',ig:'p/DYjAiwribZ5'},
+ {id:'mr-remora',n:'Remora Pro',b:'Mad Rock',c:'shoes',p:4999,s:{cl:'v',pr:'aggr'},t:'For modern indoor bouldering: downturned, thin midsole, solid toe and a 3D heel rim.',th:'สำหรับโบลเดอร์ในยิม โค้งลง พื้นกลางบาง ปลายแน่น ส้น 3D',ig:'reel/DWX2OGDie8H'},
+ {id:'ft-hiangle-pro',n:'Hiangle Pro',b:'Five Ten',c:'shoes',p:7490,s:{cl:'v',pr:'aggr'},t:'Aggressive and sensitive, built for precision.',th:'โค้งมากและไวต่อสัมผัส เน้นความแม่นยำ',ig:'reel/DUzmlTZiXRk',ft:1},
+ {id:'ft-hiangle',n:'Hiangle',b:'Five Ten',c:'shoes',p:6990,s:{cl:'v',pr:'aggr'},t:"Aggressive, from gym sessions to real rock. Men's and women's sizes.",th:'โค้งมาก ใช้ได้ทั้งยิมและผาจริง มีไซซ์ชายและหญิง',ig:'reel/DUzmlTZiXRk',ft:1},
+ {id:'ft-hiangle-lv',n:'Hiangle LV',b:'Five Ten',c:'shoes',p:null,s:{cl:'v',pr:'aggr',vol:'lv'},t:'Low-volume Hiangle.',th:'Hiangle ทรงเตี้ย',ig:'reel/DVtHVD3iXjc',ft:1},
+ {id:'te-aruma',n:'Aruma',b:'Tenaya',c:'shoes',p:null,s:{cl:'v',pr:'aggr'},t:'Aggressive split-sole shoe for steep gym walls and comp-style boulders.',th:'พื้นแยก โค้งมาก สำหรับผนังชันในยิมและโบลเดอร์สไตล์แข่ง',ig:'p/DU91LvtEUTM'},
+ {id:'sc-instinct-vsr-lv',n:'Instinct VSR LV',b:'Scarpa',c:'shoes',img:'scarpa-instinct-vsr-lv',p:null,s:{cl:'v',pr:'aggr',vol:'lv'},ig:'p/DVBN3_4CRgn'},
+ {id:'sc-drago-lv',n:'Drago LV',b:'Scarpa',c:'shoes',img:'scarpa-drago-lv',p:null,s:{cl:'v',pr:'aggr',vol:'lv'},ig:'p/DVBN3_4CRgn'},
+ {id:'sc-drago-xt',n:'Drago XT',b:'Scarpa',c:'shoes',img:'scarpa-drago-xt',p:null,s:{cl:'v',pr:'aggr'},ig:'p/DVBN3_4CRgn'},
+ {id:'sc-veloce',n:'Veloce',b:'Scarpa',c:'shoes',img:'scarpa-veloce',p:null,s:{cl:'v',pr:'mod'},ig:'p/DVBN3_4CRgn'},
+ {id:'sc-veloce-wmn',n:'Veloce WMN',b:'Scarpa',c:'shoes',img:'scarpa-veloce-wmn',p:null,s:{cl:'v',pr:'mod',g:'W'},ig:'p/DVBN3_4CRgn'},
+ {id:'bd-method-s',n:'Method S Men',b:'Black Diamond',c:'shoes',img:'bd-method-s-men',p:null,s:{cl:'v',pr:'mod'},ig:'p/DTwe8FHCVOa'},
+ {id:'bd-method-s-w',n:'Method S Women',b:'Black Diamond',c:'shoes',img:'bd-method-s-women',p:null,s:{cl:'v',pr:'mod',g:'W'},ig:'p/DTwe8FHCVOa'},
+ {id:'bd-momentum',n:'Momentum Men',b:'Black Diamond',c:'shoes',img:'bd-momentum-men',p:null,s:{cl:'v',pr:'flat'},ig:'p/DTwe8FHCVOa'},
+ {id:'bd-momentum-w',n:'Momentum Women',b:'Black Diamond',c:'shoes',img:'bd-momentum-women',p:null,s:{cl:'v',pr:'flat',g:'W'},ig:'p/DTwe8FHCVOa'},
+ {id:'te-indalo',n:'Indalo',b:'Tenaya',c:'shoes',img:'tenaya-indalo',p:null,s:{cl:'v',pr:'aggr'},ig:'p/DTCu320CWKB'},
+ {id:'te-oasi',n:'Oasi',b:'Tenaya',c:'shoes',img:'tenaya-oasi',p:null,s:{cl:'v',pr:'aggr'},ig:'p/DTCu320CWKB'},
+ {id:'te-iati',n:'Iati',b:'Tenaya',c:'shoes',img:'tenaya-iati',p:null,s:{cl:'v',pr:'aggr'},ig:'p/DTCu320CWKB'},
+ {id:'te-tanta',n:'Tanta',b:'Tenaya',c:'shoes',img:'tenaya-tanta',p:null,s:{cl:'v',pr:'flat'},ig:'p/DTCu320CWKB'},
+ {id:'si-roam-soft',n:'Roam Soft',b:'So iLL',c:'shoes',img:'soill-roam-soft',p:null,s:{cl:'s'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-roam-rigid',n:'Roam Rigid',b:'So iLL',c:'shoes',img:'soill-roam-rigid',p:null,s:{cl:'s'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-torque',n:'Torque',b:'So iLL',c:'shoes',img:'soill-torque',p:null,s:{cl:'v'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-torque-lv',n:'Torque LV',b:'So iLL',c:'shoes',img:'soill-torque-lv',p:null,s:{cl:'v',vol:'lv'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-torque-av1',n:'Torque AV1',b:'So iLL',c:'shoes',img:'soill-torque-av1',p:null,s:{cl:'v'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-stay',n:'Stay',b:'So iLL',c:'shoes',img:'soill-stay',p:null,s:{cl:'v'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-stay-lv',n:'Stay LV',b:'So iLL',c:'shoes',img:'soill-stay-lv',p:null,s:{cl:'v',vol:'lv'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-catch',n:'Catch',b:'So iLL',c:'shoes',img:'soill-catch',p:null,s:{cl:'s'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-street',n:'Street',b:'So iLL',c:'shoes',img:'soill-street',p:null,s:{cl:'v',pr:'mod'},ig:'p/DSuk8I0iSGS'},
+ {id:'si-street-lv',n:'Street LV',b:'So iLL',c:'shoes',img:'soill-street-lv',p:null,s:{cl:'v',pr:'mod',vol:'lv'},ig:'p/DSuk8I0iSGS'},
+ {id:'bd-circuit',n:'Circuit crash pad',b:'Black Diamond',c:'pads',img:'bd-circuit',p:7999,t:'Colours: Rust Orange, Lagoon.',th:'สี Rust Orange และ Lagoon',ig:'reel/DUwwLDeid0K'},
+ {id:'ed-ohmega',n:'Ohmega',b:'Edelrid',c:'belay',img:'edelrid-ohmega',p:null,t:'Assisted-braking device, only 190 g. Limited stock.',th:'อุปกรณ์ช่วยเบรก น้ำหนักเพียง 190 กรัม สต็อกจำกัด',ig:'p/DTpbJOgCVEU'},
+ {id:'ru-magdust-pro',n:'Magdust Pro',b:'Rungne',c:'chalk',img:'rungne-magdust',p:990,ig:'reel/DYUXySmS-yd'},
+ {id:'ru-magdust-sd',n:'Magdust Superdry',b:'Rungne',c:'chalk',img:'rungne-magdust',p:890,ig:'reel/DYUXySmS-yd'},
+ {id:'ru-magdust',n:'Magdust',b:'Rungne',c:'chalk',img:'rungne-magdust',p:850,ig:'reel/DYUXySmS-yd'},
+ {id:'bt-dogbutt',n:'Dog-butt chalk bag',b:'Backtails',c:'chalk',p:1290,t:'Fluffy chalk bag handmade by Thai artisans.',th:'ถุงชอล์กขนฟู ทำมือโดยช่างไทย',ig:'p/DU47KHAkq9i'},
+ {id:'cr-bundle',n:'Crimpy + Masochist bundle',b:'Crimpy',c:'training',p:1739,fixed:1500,t:'Anniversary bundle price.',th:'ราคาชุดพิเศษช่วงครบรอบ',ig:'p/DgZ0HSrmMbX'},
+ {id:'rh-skin',n:'Rhino Skin Solutions',b:'Rhino',c:'skin',p:null,t:'Skin care made for climbers, to repair and toughen your tips.',th:'ครีมดูแลผิวสำหรับนักปีน',ig:'reel/DUupfFTEeMi'},
+ {id:'b3-pants',n:'Climbing pants',b:'Bobbin Three',c:'apparel',p:null,t:'Climbing pants from Bobbin Three.',th:'กางเกงปีนผาจาก Bobbin Three',ig:'reel/DVYCz2tktxl'},
+ {id:'sc-tee',n:'Brand launch T-shirt',b:'SENDCARTEL',c:'apparel',img:'sc-tshirt',p:690,t:'"We don\'t project. We send." 100% cotton, made in Thailand. Black or white.',th:'ผ้าฝ้าย 100% ผลิตในไทย สีดำหรือขาว',ig:'p/DSISH84CZ_G'}
+];
+const DEALS={'Black Diamond':['up',20],'Mad Rock':['up',20],'Sterling':['pct',20],'Vola':['pct',20],'Klymb':['b2',20],'Unusual Mushroom':['b2',10],'Petzl':['pct',15],'Finger Factory':['pct',15],'SGUM':['pct',15],'Tiny Things':['pct',15],'So iLL':['pct',10],'Ocun':['pct',10],'La Sportiva':['pct',10],'Five Ten':['pct',10],'Tenaya':['pct',10],'Peradra':['pct',10],'Friction Labs':['pct',10],'Rhino':['pct',10],'Rungne':['pct',10],'Soor':['pct',10],'Underground Climb':['pct',10],'Basewither':['pct',10],'CRAGbound':['pct',10],'Tubbies Tape':['pct',10],'Crimpy':['pct',10],'Chalk Shock':['pct',10],'Dari':['pct',10]};
+const STRIP=['Black Diamond','Mad Rock','So iLL','Five Ten','Tenaya','Rungne'];
+const CATS={shoes:['Shoes','รองเท้า'],chalk:['Chalk and bags','ชอล์กและถุงชอล์ก'],skin:['Skin care','ดูแลผิว'],belay:['Belay','บีเลย์'],pads:['Pads','แครชแพด'],training:['Training','อุปกรณ์ฝึก'],apparel:['Apparel','เสื้อผ้า']};
+const SPEC={v:['Velcro','เวลโคร'],l:['Lace','เชือกผูก'],s:['Slipper','สลิปเปอร์'],flat:['Flat','แบน'],mod:['Moderate','โค้งปานกลาง'],aggr:['Aggressive','โค้งมาก'],lv:['LV (low volume)','LV (ทรงเตี้ย)'],W:["Women's",'ผู้หญิง']};
+const FINDER=[['all',['Any shoe','ทุกรุ่น']],['first',['First pair (flat)','คู่แรก (แบน)']],['mod',['All-rounder (moderate)','ใช้ทั่วไป (โค้งปานกลาง)']],['steep',['Steep and bouldering','ผนังชัน / โบลเดอร์']],['lv',["Narrow or women's",'เท้าแคบ / ผู้หญิง']],['priced',['Price posted','มีราคา']]];
+const EXPL={v:[['Velcro straps','Quick on and off between climbs.'],['สายเวลโคร','ใส่และถอดได้เร็วระหว่างปีน']],l:[['Laces','Fine-tune the fit along the whole foot.'],['เชือกผูก','ปรับความกระชับได้ตลอดทั้งเท้า']],s:[['Slipper','No straps; a snug, sock-like fit for feel on small holds.'],['สลิปเปอร์','ไม่มีสายรัด กระชับเหมือนถุงเท้า สัมผัสโฮลด์เล็กได้ดี']],flat:[['Flat profile','Comfortable for long sessions; a good first shoe.'],['ทรงแบน','ใส่สบายได้นาน เหมาะเป็นคู่แรก']],mod:[['Moderate downturn','An all-rounder for gym walls, from slab to overhang.'],['โค้งปานกลาง','ใช้ได้ทุกแบบในยิม ตั้งแต่ผนังเอียงถึงผนังชัน']],aggr:[['Aggressive downturn','Built for steep walls, small holds and toe hooks.'],['โค้งมาก','ออกแบบสำหรับผนังชัน โฮลด์เล็ก และการเกี่ยวปลายเท้า']],lv:[['Low volume (LV)','For narrower or lower-volume feet.'],['ทรงเตี้ย (LV)','สำหรับเท้าแคบหรือหลังเท้าต่ำ']],W:[["Women's fit",'Shaped for a narrower heel and foot.'],['ทรงผู้หญิง','ส้นและเท้าแคบกว่า']]};
+const BR=['Scarpa','So iLL','Tenaya','Black Diamond','La Sportiva','Five Ten','Evolv','Ocun','Mad Rock','Petzl','Edelrid','Wild Country','Sterling','Mojo','Unparallel','Friction Labs','Rungne','Rhino','Klymb','Crimpy','Chalk Shock','SGUM','Vola','Tiny Things','Unusual Mushroom','Finger Factory','Peradra','Poda','Soor','Underground Climb','Basewither','CRAGbound','Tubbies Tape','Dari','Ratom','Get a Grip','Progression','Rockcamp','Backtails','Bobbin Three'];
+const SIZES=[];for(let s=35;s<=46;s+=.5)SIZES.push(String(s));
+const T={
+ promo:['1st Anniversary Sale','ลดครบรอบ 1 ปี'],promoT:['Up to 20% off, 2–14 Dec 2026','ลดสูงสุด 20% วันที่ 2–14 ธ.ค. 2026'],seeDeals:['See the deals','ดูดีล'],shopDeals:['Shop the deals','ช้อปดีล'],
+ nShop:['Shop','ร้านค้า'],nDeals:['Deals','ดีล'],nResole:['Resole','ซ่อมพื้น'],nBrands:['Brands','แบรนด์'],nVisit:['Visit','มาที่ร้าน'],bag:['Bag','ตะกร้า'],
+ h1:['Climbing equipment','อุปกรณ์ปีนผา'],
+ heroP:['Try the whole line-up on our wall at Victory Monument, then order here or by DM. Shoes, chalk, ropes, pads and more from 40 brands.','ลองทั้งไลน์อัพบนผนังของเราที่อนุสาวรีย์ชัยฯ แล้วสั่งที่นี่หรือทาง DM รองเท้า ชอล์ก เชือก แครชแพด และอีกมากจาก 40 แบรนด์'],
+ ctaShop:['Shop the wall','ช้อปเลย'],ctaVisit:['Visit the store','มาที่ร้าน'],
+ stripT:['Anniversary sale','ลดครบรอบ'],allDeals:['All 27 brand deals','ดูดีลทั้ง 27 แบรนด์'],
+ anniTag:['1st Anniversary','ครบรอบ 1 ปี'],anniH1:['40 brands.','40 แบรนด์'],anniH2:['One celebration.','ฉลองไปด้วยกัน'],
+ anniP:['One year of climbing, connecting and growing together. To say thank you, our partner brands are running deals of up to 20% off.','หนึ่งปีแห่งการปีน การพบปะ และการเติบโตไปด้วยกัน เพื่อขอบคุณ แบรนด์พาร์ทเนอร์ของเราจัดดีลลดสูงสุด 20%'],
+ anniEnded:['Thank you for celebrating our first year with us. Follow @sendcartel for the next deals.','ขอบคุณที่ร่วมฉลองปีแรกกับเรา ติดตาม @sendcartel สำหรับดีลครั้งหน้า'],
+ luckyH:['Lucky draw','ลุ้นรางวัล'],luckyP:['Every ฿4,000 you spend gets one lucky draw ticket. Grand prize: Five Ten Samba Climbing shoes in black.','ทุกยอดซื้อ ฿4,000 รับสิทธิ์ลุ้นรางวัล 1 สิทธิ์ รางวัลใหญ่: รองเท้า Five Ten Samba Climbing สีดำ'],
+ bagH:['Free shoe bag','รับถุงรองเท้าฟรี'],bagP:['Buy any climbing shoes during the celebration and get a free SENDCARTEL shoe bag.','ซื้อรองเท้าปีนผาคู่ใดก็ได้ช่วงฉลอง รับถุงรองเท้า SENDCARTEL ฟรี'],
+ bundleH:['Crimpy + Masochist bundle','ชุด Crimpy + Masochist'],bundleP:['฿1,500 for the pair, down from ฿1,739.','ราคาชุด ฿1,500 จากปกติ ฿1,739'],
+ dealNote:['Each brand sets its own terms; we confirm the final price in store or by DM.','แต่ละแบรนด์มีเงื่อนไขของตัวเอง เรายืนยันราคาสุดท้ายที่ร้านหรือทาง DM'],
+ dPct:['−{v}%','ลด {v}%'],dUp:['Up to −{v}%','ลดสูงสุด {v}%'],dB2:['Buy 2, −{v}%','ซื้อ 2 ลด {v}%'],
+ howH:['How ordering works','สั่งซื้ออย่างไร'],s1:['Add to bag','ใส่ตะกร้า'],s2:['Send your order by DM','ส่งรายการทาง DM'],s3:['We confirm stock, size and price','เรายืนยันสต็อก ไซซ์ และราคา'],s4:['Pay, then pick up or we ship','ชำระเงิน แล้วรับที่ร้านหรือให้เราจัดส่ง'],
+ noCharge:['Nothing is charged on this website.','เว็บไซต์นี้ไม่มีการตัดเงินใดๆ'],shipNote:['Shipping details: ask us in DM.','รายละเอียดการจัดส่ง: สอบถามทาง DM'],
+ shopH:['Shoes and gear','รองเท้าและอุปกรณ์'],srcNote:['From SENDCARTEL\'s Instagram posts. Where no price was posted, it says "Price by DM".','ข้อมูลจากโพสต์ Instagram ของ SENDCARTEL สินค้าที่ไม่มีราคาจะแสดงว่า "ถามราคาใน DM"'],
+ finder:['Shoe finder','ตัวช่วยเลือกรองเท้า'],sFeat:['Newest first','ใหม่ล่าสุด'],sLo:['Priced items first, low to high','สินค้ามีราคาก่อน ต่ำไปสูง'],sHi:['Priced items first, high to low','สินค้ามีราคาก่อน สูงไปต่ำ'],search:['Search models','ค้นหารุ่น'],sortL:['Sort','เรียง'],brandL:['Brand','แบรนด์'],
+ everything:['Everything','ทั้งหมด'],allBrands:['All brands','ทุกแบรนด์'],dealsChip:['Anniversary deals','ดีลครบรอบ'],filters:['Filters','ตัวกรอง'],clearN:['Clear filters ({n})','ล้างตัวกรอง ({n})'],
+ items:['{n} items','{n} รายการ'],item:['1 item','1 รายการ'],size:['Size (EU)','ไซซ์ (EU)'],unsure:['Not sure, ask in DM','ไม่แน่ใจ ถามใน DM'],add:['Add to bag','ใส่ตะกร้า'],pick:['Pick a size first','เลือกไซซ์ก่อน'],added:['Added','เพิ่มแล้ว'],
+ byDM:['Price by DM','ถามราคาใน DM'],save:['Save {x}','ประหยัด {x}'],ends:['−{d}% · ends 14 Dec','−{d}% · ถึง 14 ธ.ค.'],brandDeal:['Brand deal −{d}% in store','ดีลแบรนด์ ลด {d}% ที่ร้าน'],upBadge:['Up to −{d}% · ask for deal price','ลดสูงสุด {d}% · ถามราคาดีล'],b2Badge:['Buy 2, −{d}%','ซื้อ 2 ลด {d}%'],bundle:['Anniversary bundle','ชุดพิเศษครบรอบ'],nw:['New','ใหม่'],
+ seePost:['See the post','ดูโพสต์'],fitLink:['How should it fit?','ควรใส่แบบไหน?'],fitFT:['Shop tip: most climbers choose street size or half a size down.','คำแนะนำจากร้าน: ส่วนใหญ่เลือกไซซ์ปกติหรือเล็กลงครึ่งไซซ์'],
+ fitHelp:['How should climbing shoes fit? Snug and secure, with no sharp pain. Sizing differs by brand, so try them on our wall or pick "Not sure, ask in DM" and tell us your street shoe size.','รองเท้าปีนผาควรใส่อย่างไร? กระชับ แน่น แต่ไม่เจ็บแปลบ แต่ละแบรนด์ไซซ์ต่างกัน มาลองที่ผนังของเรา หรือเลือก "ไม่แน่ใจ ถามใน DM" แล้วบอกไซซ์รองเท้าปกติของคุณ'],
+ online:['Listed online','มีขายออนไลน์'],
+ empty:["Nothing matches yet. Clear a filter, or DM us and we'll check the wall.",'ยังไม่มีสินค้าที่ตรงกัน ล้างตัวกรอง หรือทัก DM ให้เราเช็กที่ร้าน'],clear:['Clear filters','ล้างตัวกรอง'],
+ rsH:['Resole your shoes','ซ่อมพื้นรองเท้า'],rsP:['SENDCARTEL is the official drop-off hub for Rock Bottom Resoles. Bring your shoes in, fill out the drop-off form at the counter and pay. We send shoes every Monday at noon, and resoling takes about 1–2 weeks.','SENDCARTEL เป็นจุดรับส่งอย่างเป็นทางการของ Rock Bottom Resoles นำรองเท้ามาที่ร้าน กรอกฟอร์มที่เคาน์เตอร์ และชำระเงิน เราส่งรองเท้าทุกวันจันทร์เที่ยง ใช้เวลาซ่อมประมาณ 1–2 สัปดาห์'],
+ rsBtn:['Book a resole by DM','จองซ่อมพื้นทาง DM'],rsMsgT:['Hi SENDCARTEL, I\'d like to book a resole. Shoes: ____ Half/full: ____ Rubber: ____','สวัสดี SENDCARTEL ขอจองซ่อมพื้นรองเท้า รุ่น: ____ ครึ่ง/เต็ม: ____ ยาง: ____'],rsCopied:['Message copied. Paste it in the DM and fill in the blanks.','คัดลอกข้อความแล้ว วางใน DM แล้วกรอกรายละเอียด'],
+ rsHalf:['Half resole','เปลี่ยนพื้นครึ่ง'],rsFull:['Full resole','เปลี่ยนพื้นเต็ม'],rsRand:['Rand repair','ซ่อมขอบยาง'],rsRatom:['Ratom rubber, half or full','ยาง Ratom ครึ่งหรือเต็ม'],rsNote:['Choose your rubber, or let the resoler pick for you.','เลือกยางเอง หรือให้ช่างเลือกให้'],
+ pbH:['40 brands on the wall','40 แบรนด์บนผนัง'],pbP:["Anniversary deals are shown under each brand. A red dot means we list it online; tap any other brand to ask what's in store.",'ดีลครบรอบแสดงใต้ชื่อแบรนด์ จุดแดงคือมีขายออนไลน์ แตะแบรนด์อื่นเพื่อถามสต็อกที่ร้าน'],
+ inStore:['{b} is on our wall in store.','{b} มีอยู่ที่ร้าน'],askB:['Ask about {b} stock','ถามสต็อก {b}'],askMsg:['Hi SENDCARTEL, do you have {b} in stock?','สวัสดี SENDCARTEL มีสินค้า {b} ในสต็อกไหมครับ/คะ'],askCopied:['Question copied. Paste it in the DM.','คัดลอกคำถามแล้ว วางในแชท DM ได้เลย'],
+ vH:['Come try the line-up on','มาลองทั้งไลน์อัพ'],vWhere:['Where','ที่ตั้ง'],vWhereD:['Victory Monument, 3rd floor, in the same building as Pranakorn Noodle. About 500 m from BTS Victory Monument: follow the skywalk between exits 3 and 4.','อนุสาวรีย์ชัยฯ ชั้น 3 อาคารเดียวกับก๋วยเตี๋ยวพระนคร ห่างจาก BTS อนุสาวรีย์ชัยฯ ราว 500 ม. เดินตามสกายวอล์กระหว่างทางออก 3 และ 4'],
+ vOpen:['Open','เวลาเปิด'],vOpenD:['Wednesday to Monday, 11:00–20:00. Closed on Tuesday.','วันพุธ–วันจันทร์ 11:00–20:00 ปิดวันอังคาร'],vPark:['Parking','ที่จอดรถ'],vParkD:['Victory Hub (Soi Ratchawithi 8), ฿40 an hour, or Center One Shopping Plaza.','Victory Hub (ซอยราชวิถี 8) ชั่วโมงละ ฿40 หรือเซ็นเตอร์วัน'],
+ vCall:['Call','โทร'],v2B:['Message @sendcartel','ทัก @sendcartel'],vMap:['Open in Maps','เปิดในแผนที่'],vFig:['The try-on wall: test your fit on real holds before you buy.','ผนังลองรองเท้า: ลองเหยียบโฮลด์จริงก่อนซื้อ'],
+ since:['More than a store, a climbing community. Since Dec 2025.','ไม่ใช่แค่ร้าน แต่เป็นคอมมูนิตี้นักปีน ตั้งแต่ ธ.ค. 2025'],
+ yourBag:['Your bag','ตะกร้าของคุณ'],closeBag:['Close bag','ปิดตะกร้า'],youSave:['You save','ประหยัด'],total:['Total','รวม'],pickup:['Pick up in store','รับที่ร้าน'],ship:['Ship to me','จัดส่ง'],
+ previewL:['Your order message','ข้อความสั่งซื้อของคุณ'],copyBtn:['Copy order message','คัดลอกข้อความสั่งซื้อ'],dmBtn:['Open Instagram DM','เปิด Instagram DM'],
+ askNote:['Items marked "Price by DM" aren\'t in the total. We\'ll quote them in DM.','สินค้าที่ระบุ "ถามราคาใน DM" ยังไม่รวมในยอด เราจะแจ้งราคาใน DM'],
+ bagNote:['We confirm the final price, stock and size in DM before you pay.','เราจะยืนยันราคา สต็อก และไซซ์ใน DM ก่อนชำระเงิน'],bagEmpty:['Your bag is empty. Add a pair from the line-up.','ตะกร้ายังว่าง เลือกจากไลน์อัพได้เลย'],
+ copied:['Copied. Now open the DM and paste it to @sendcartel.','คัดลอกแล้ว เปิด DM แล้ววางข้อความถึง @sendcartel'],blocked:['Copy was blocked here. The message above is selected: copy it, then open the DM.','คัดลอกอัตโนมัติไม่ได้ ข้อความด้านบนถูกเลือกไว้แล้ว คัดลอก แล้วเปิด DM'],
+ toastAdd:['Added {n}{s}. Bag: {c}','เพิ่ม {n}{s} แล้ว ตะกร้า: {c}'],remove:['Remove','ลบ'],
+ less:['One less','ลดหนึ่ง'],more:['One more','เพิ่มหนึ่ง'],each:['each','ต่อชิ้น'],askSize:['size: please advise','ไซซ์: ขอคำแนะนำ'],priceQ:['price?','ขอราคา'],
+ oHi:['Hi SENDCARTEL, I would like to order (ref {r}):','สวัสดี SENDCARTEL ขอสั่งสินค้า (รหัส {r}):'],oGet:['Delivery: {g}','การรับสินค้า: {g}'],oTot:['Total for priced items {t}','ยอดรวมสินค้าที่มีราคา {t}'],oEmpty:['Add something to your bag to build your order message.','ใส่สินค้าลงตะกร้าเพื่อสร้างข้อความสั่งซื้อ'],
+ specH:['Spec','สเปก'],sizeH:['Sizing','การเลือกไซซ์'],vNew:['New','ใหม่'],vLead:['Same Veloce toe. A new heel, a stronger strap, and an LV for narrow feet. In store since 14 Nov.','ปลายเท้าแบบ Veloce เดิม ส้นใหม่ สายรัดแข็งแรงขึ้น และรุ่น LV สำหรับเท้าแคบ มีที่ร้านตั้งแต่ 14 พ.ย.'],vF1:['Redesigned heel','ส้นออกแบบใหม่'],vF1d:['Holds the foot tighter and hooks harder than the old Veloce.','กระชับกว่าและเกี่ยวส้นได้แน่นกว่า Veloce รุ่นเดิม'],vF2:['Reinforced Z-strap','สาย Z-Strap เสริมแรง'],vF2d:['Stronger, and you can trim it to fit your foot.','แข็งแรงขึ้น และตัดปรับให้พอดีเท้าได้'],vF3:['4 mm S72 sole','พื้น S72 หนา 4 มม.'],vF3d:['Soft, grippy rubber for smearing on volumes, with sticky M50 on the rand and toe.','ยางนิ่มเกาะดี สเมียร์บนวอลุ่มได้ดี และยาง M50 ที่ขอบและปลายเท้า'],vF4:['Moderate downturn','โค้งปานกลาง'],vF4d:['Flexan midsole, slight asymmetry. Built for the gym, from slab to overhang.','พื้นกลาง Flexan เบี้ยวเล็กน้อย ออกแบบเพื่อยิม ตั้งแต่ผนังเอียงถึงผนังชัน'],vF5:['Two fits','สองทรง'],vF5d:['Veloce V for regular feet, Veloce V LV for narrow, low-volume feet. Resoleable.','Veloce V สำหรับเท้าปกติ Veloce V LV สำหรับเท้าแคบ ซ่อมพื้นได้'],vSee:['See Veloce V','ดู Veloce V'],vSeeLV:['See Veloce V LV','ดู Veloce V LV'],details:['Details','รายละเอียด'],back:['Back to the shop','กลับไปที่ร้านค้า'],aboutH:['About this model','เกี่ยวกับรุ่นนี้'],moreFrom:['More from {b}','สินค้าอื่นจาก {b}'],askItem:['Ask about this by DM','ถามเกี่ยวกับสินค้านี้ทาง DM'],askItemMsg:['Hi SENDCARTEL, I\'m interested in the {n}. Is it in stock, and what\'s the price?','สวัสดี SENDCARTEL สนใจ {n} มีของไหม และราคาเท่าไหร่ครับ/คะ'],askCopiedI:['Question copied. Paste it in the DM.','คัดลอกคำถามแล้ว วางในแชท DM ได้เลย'],genNote:['Model details are general guidance. Ask us to confirm fit and spec.','ข้อมูลรุ่นเป็นแนวทางทั่วไป สอบถามเราเพื่อยืนยันไซซ์และสเปก'],fromPost:['From the shop\'s post','จากโพสต์ของร้าน'],
+ left:['{n} days left','เหลืออีก {n} วัน'],lastDay:['Last day','วันสุดท้าย'],starts:['Starts 2 Dec','เริ่ม 2 ธ.ค.']
+};
+let lang='en';
+try{lang=localStorage.getItem('sc-lang')||((navigator.language||'').toLowerCase().startsWith('th')?'th':'en')}catch(e){}
+const L=()=>lang==='th'?1:0;
+const t=(k,v={})=>{let s=(T[k]||[k,k])[L()];for(const[a,b]of Object.entries(v))s=s.replace('{'+a+'}',b);return s};
+const thb=n=>'฿'+n.toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=el=>el.scrollIntoView({behavior:reduce?'auto':'smooth'});
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const now=new Date(),start=new Date('2026-12-02T00:00:00+07:00'),end=new Date('2026-12-14T23:59:59+07:00');
+const live=now>=start&&now<=end;
+const dealOf=x=>live&&x.b!=='Crimpy'?DEALS[x.b]:null;
+const sale=x=>{if(x.p==null)return null;if(x.fixed&&live)return x.fixed;const d=dealOf(x);return d&&d[0]==='pct'?Math.round(x.p*(1-d[1]/100)):x.p};
+const onDeal=x=>!!(dealOf(x)||(x.fixed&&live));
+const nameOf=x=>x.n.toLowerCase().includes(x.b.toLowerCase())?x.n:x.b+' '+x.n;
+const st={cat:'all',br:'all',fd:'all',deal:false,sort:'feat',q:''};
+let bag=[];
+try{bag=JSON.parse(localStorage.getItem('sc-bag2')||'[]');if(!Array.isArray(bag))bag=[];bag=bag.filter(i=>i&&P.some(p=>p.id===i.id)&&i.q>0)}catch(e){bag=[]}
+const save=()=>{try{localStorage.setItem('sc-bag2',JSON.stringify(bag))}catch(e){}};
+const byId=id=>P.find(p=>p.id===id);
+
+/* filter state <-> plain #name hash */
+function toHash(){
+  const parts=[];if(st.cat!=='all')parts.push('c-'+st.cat);if(st.br!=='all')parts.push('b-'+slug(st.br));if(st.fd!=='all')parts.push('f-'+st.fd);if(st.deal)parts.push('deals-on');
+  const h=parts.length?'#'+parts.join('--'):'';
+  const cur=location.hash.slice(1);if(cur.startsWith('item-'))return;if(!h&&!/^(c-|b-|f-|deals-on)/.test(cur))return;
+  try{history.replaceState(null,'',h||location.pathname+location.search)}catch(e){}
+}
+function fromHash(){
+  const h=decodeURIComponent(location.hash.slice(1));if(!h)return false;let hit=false;
+  for(const p of h.split('--')){
+    if(p.startsWith('c-')&&CATS[p.slice(2)]){st.cat=p.slice(2);hit=true}
+    else if(p.startsWith('b-')){const b=[...new Set(P.map(x=>x.b))].find(b=>slug(b)===p.slice(2));if(b){st.br=b;hit=true}}
+    else if(p.startsWith('f-')&&FINDER.some(f=>f[0]===p.slice(2))){st.fd=p.slice(2);hit=true}
+    else if(p==='deals-on'&&live){st.deal=true;hit=true}
+  }
+  return hit;
+}
+
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t)});
+  $('#closeBag').setAttribute('aria-label',t('closeBag'));
+  $('#q').placeholder=t('search');$('#q').setAttribute('aria-label',t('search'));
+  $('#sort').setAttribute('aria-label',t('sortL'));$('#brandSel').setAttribute('aria-label',t('brandL'));
+  const lb=$('#lang');if(lang==='th'){lb.textContent='EN';lb.lang='en';lb.setAttribute('aria-label','Read in English')}else{lb.textContent='ไทย';lb.lang='th';lb.setAttribute('aria-label','อ่านเป็นภาษาไทย')}
+  const d=Math.ceil((end-now)/864e5);
+  $('#left').textContent=now<start?t('starts'):d<=1?t('lastDay'):t('left',{n:d});
+  if(!live&&now>end){$('#promo').hidden=true;$('#strip').hidden=true;$('#perks').hidden=true;$('#anniBtn').hidden=true;$('#anniP').textContent=t('anniEnded')}
+  $('#stripBrands').innerHTML=STRIP.map(b=>`<button data-sb="${esc(b)}">${esc(b)}<b>${dealText(b)}</b></button>`).join('');
+  $('#brandSel').innerHTML=['all',...new Set(P.map(x=>x.b))].map(b=>`<option value="${esc(b)}">${b==='all'?t('allBrands'):esc(b)}</option>`).join('');
+  buildChips();render();bagRender();buildBrands();$('#askrow').innerHTML='';if(!$('#pd').hidden)pdView();
+}
+const dealText=b=>{const d=DEALS[b];if(!d||!live)return'';return t(d[0]==='up'?'dUp':d[0]==='b2'?'dB2':'dPct',{v:d[1]})};
+function buildChips(){
+  const cats=['all',...new Set(P.map(x=>x.c))];
+  $('#cats').innerHTML=cats.map(c=>`<button class="chip" data-cat="${c}">${c==='all'?t('everything'):esc(CATS[c][L()])}</button>`).join('')+(live?`<button class="chip deal" id="dealChip">${t('dealsChip')}</button>`:'');
+  $('#finder').innerHTML=FINDER.map(([k,v])=>`<button class="chip" data-fd="${k}">${esc(v[L()])}</button>`).join('');
+  syncChips();
+}
+const activeN=()=>(st.cat!=='all')+(st.br!=='all')+(st.fd!=='all')+st.deal+(st.q.trim()?1:0);
+function syncChips(){
+  document.querySelectorAll('[data-cat]').forEach(c=>c.setAttribute('aria-pressed',c.dataset.cat===st.cat));
+  document.querySelectorAll('[data-fd]').forEach(c=>c.setAttribute('aria-pressed',c.dataset.fd===st.fd));
+  const dc=$('#dealChip');if(dc)dc.setAttribute('aria-pressed',st.deal);
+  const shoeView=st.cat==='all'||st.cat==='shoes';$('#finderL').hidden=$('#finder').hidden=!shoeView;
+  $('#brandSel').value=st.br;$('#sort').value=st.sort;
+  const n=activeN();$('#clearAll').hidden=!n;$('#clearAll').textContent=t('clearN',{n});
+  const extra=(st.br!=='all')+(st.fd!=='all')+(st.q.trim()?1:0)+(st.sort!=='feat');
+  $('#fbtn').textContent=t('filters')+(extra?` (${extra})`:'');
+}
+const fdOk=x=>{const s=x.s||{};switch(st.fd){case'all':return true;case'priced':return x.p!=null&&x.c==='shoes';case'first':return s.pr==='flat';case'mod':return s.pr==='mod';case'steep':return s.pr==='aggr';case'lv':return s.vol==='lv'||s.g==='W'}return true};
+function badge(x){
+  if(x.fixed&&live)return `<span class="badge">${t('bundle')}</span>`;
+  const d=dealOf(x);if(!d)return'';
+  if(d[0]==='up')return `<span class="badge">${t('upBadge',{d:d[1]})}</span>`;
+  if(d[0]==='b2')return `<span class="badge">${t('b2Badge',{d:d[1]})}</span>`;
+  return `<span class="badge">${x.p==null?t('brandDeal',{d:d[1]}):t('ends',{d:d[1]})}</span>`;
+}
+const tileSeeds=[3,11,29,47];
+function card(x,i){
+  const shoe=x.c==='shoes',s=x.s||{};
+  const specs=shoe?[s.cl,s.pr,s.vol,s.g].filter(Boolean).map(k=>`<span>${esc(SPEC[k][L()])}</span>`).join(''):'';
+  const sizes=shoe?`<select aria-label="${t('size')}: ${esc(x.n)}"><option value="" selected disabled>${t('size')}</option><option value="ask">${t('unsure')}</option>${SIZES.map(v=>`<option value="EU ${v}">EU ${v}</option>`).join('')}</select>`:'';
+  const k=x.id.length%tileSeeds.length;
+  const pic=x.img?`<img src="img/p/${x.img}.jpg" alt="${esc(x.b+' '+x.n)}"${x.fit?' class="contain"':''} loading="lazy" decoding="async">`:`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#topoTile${k}"/></svg><div aria-hidden="true"><div class="bn wm">${esc(x.b)}</div><span class="cw script">${esc(x.n)}</span></div>`;
+  const sp=sale(x),d=dealOf(x);
+  let price;
+  if(x.p==null)price=`<b class="byDM">${t('byDM')}</b>`;
+  else{price=`<b>${thb(sp)}</b>`;if(sp<x.p)price+=`<s>${thb(x.p)}</s><em>${t('save',{x:thb(x.p-sp)})}</em>`;else if(d&&d[0]==='up')price+=`<em>${t('upBadge',{d:d[1]})}</em>`}
+  const dd=D[x.id],desc=dd?dd[lang==='th'?'th':'en']:(lang==='th'?x.th:x.t);
+  const spec=dd?`<div><h3 class="wm" style="font-size:18px;margin:6px 0 8px">${t('specH')}</h3><dl class="spec">${Object.entries(dd.spec).map(([k,v])=>`<dt>${SPL[k][L()]}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`:'';
+  const szTip=dd&&dd.sz?`<p class="fittip" style="font-size:15px"><b>${t('sizeH')}:</b> ${esc(dd.sz)}</p>`:'';
+  return `<article class="card"><a class="pic" href="#item-${x.id}" aria-label="${esc(x.b+' '+x.n)}">${pic}${badge(x)}${x.nw?`<span class="new">${t('nw')}</span>`:''}</a>
+  <div class="body"><span class="br">${esc(x.b)}</span><h3><a href="#item-${x.id}" style="text-decoration:none">${esc(x.n)}</a></h3>${specs?`<div class="specs">${specs}</div>`:''}${desc?`<p class="desc">${esc(desc)}</p>`:''}${x.ft?`<p class="fittip">${esc(t('fitFT'))}</p>`:''}
+  <div class="price">${price}</div>
+  <div class="buy">${sizes}<button data-add="${x.id}">${t('add')}</button></div>
+  <div class="links2"><a class="tap" href="#item-${x.id}">${t('details')}</a>${shoe?`<a class="tap" href="#fitHelp">${t('fitLink')}</a>`:''}<a class="tap" href="https://www.instagram.com/${x.ig}/">${t('seePost')}</a></div></div></article>`;
+}
+function render(){
+  const q=st.q.trim().toLowerCase();
+  let R=P.filter(x=>(st.cat==='all'||x.c===st.cat)&&(st.br==='all'||x.b===st.br)&&(!st.deal||onDeal(x))&&fdOk(x)&&(!q||(x.b+' '+x.n).toLowerCase().includes(q)));
+  if(st.sort==='lo')R=[...R].sort((a,b)=>(sale(a)??1e9)-(sale(b)??1e9));
+  if(st.sort==='hi')R=[...R].sort((a,b)=>(sale(b)??-1)-(sale(a)??-1));
+  $('#grid').innerHTML=R.length?R.map(card).join(''):`<div class="empty"><p>${t('empty')}</p><button class="btn" id="clear">${t('clear')}</button></div>`;
+  $('#shown').textContent=R.length===1?t('item'):t('items',{n:R.length});
+  syncChips();toHash();
+}
+function thumb(x){return x.img?`<span class="th"><img src="img/p/${x.img}.jpg" alt=""></span>`:`<span class="th" aria-hidden="true">${esc(x.b.slice(0,6))}</span>`}
+function refOf(){let h=7;for(const ch of JSON.stringify(bag)+($('#getS').checked?'s':'p'))h=(h*31+ch.charCodeAt(0))>>>0;return 'SC-'+h.toString(36).toUpperCase().slice(-4)}
+function orderText(r){
+  const g=$('#getS').checked?t('ship'):t('pickup');
+  const lines=bag.map(i=>{const x=byId(i.id),p=sale(x);const sz=i.s==='ask'?t('askSize'):i.s;return `- ${nameOf(x)}${sz?' ('+sz+')':''} x${i.q} = ${p==null?t('priceQ'):thb(p*i.q)}`});
+  return [t('oHi',{r}),...lines,t('oGet',{g}),t('oTot',{t:$('#total').textContent})].join('\n');
+}
+function bagRender(focusSel){
+  const c=bag.reduce((a,i)=>a+i.q,0);$('#count').textContent=c;
+  $('#items').innerHTML=bag.length?bag.map((i,k)=>{const x=byId(i.id);const sz=i.s==='ask'?t('unsure'):i.s;const pr=sale(x);return `<div class="it">${thumb(x)}<div><b>${esc(nameOf(x))}</b><div class="m">${sz?esc(sz)+' · ':''}${pr==null?t('byDM'):thb(pr)+' '+t('each')}</div><button class="rm" data-rm="${k}">${t('remove')}</button></div><div class="qty"><button data-q="${k}" data-d="-1" aria-label="${t('less')}: ${esc(x.n)}">−</button><span>${i.q}</span><button data-q="${k}" data-d="1" aria-label="${t('more')}: ${esc(x.n)}">+</button></div></div>`}).join(''):`<p class="note" style="padding:24px 0;font-size:15px">${t('bagEmpty')}</p>`;
+  let tot=0,full=0,ask=false;bag.forEach(i=>{const x=byId(i.id),p=sale(x);if(p==null)ask=true;else{tot+=p*i.q;full+=x.p*i.q}});
+  $('#total').textContent=thb(tot);$('#saved').textContent=thb(full-tot);$('#savedRow').hidden=!(full-tot>0);$('#askNote').hidden=!ask;
+  const r=bag.length?refOf():'';$('#ref').textContent=r;
+  $('#preview').value=bag.length?orderText(r):t('oEmpty');$('#copyBtn').disabled=!bag.length;
+  $('#dmBtn').hidden=true;$('#msg').textContent='';
+  if(focusSel){const f=$(focusSel);if(f)f.focus();else $('#closeBag').focus()}
+}
+function copy(txt,ok,fail){try{navigator.clipboard.writeText(txt).then(ok,fail)}catch(e){fail()}}
+let toastT=0;
+function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2600);const b=$('#count');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump')}
+let isOpen=false;
+function openBag(o){if(o===isOpen)return;isOpen=o;document.body.classList.toggle('open',o);$('#bag').inert=!o;$('#main').inert=o;(o?$('#closeBag'):$('#openBag')).focus()}
+function buildBrands(){
+  const has=new Set(P.map(x=>x.b));
+  $('#bw').innerHTML=BR.map(b=>{const d=dealText(b);return `<button class="${has.has(b)?'has':''}" data-brand="${esc(b)}" aria-label="${esc(b)}${d?', '+esc(d):''}${has.has(b)?', '+t('online'):''}"><span class="n">${esc(b)}</span>${d?`<span class="d">${esc(d)}</span>`:''}</button>`}).join('');
+}
+function setBrand(b){Object.assign(st,{br:b,cat:'all',fd:'all',deal:false,q:''});$('#q').value='';render();go($('#shop'))}
+
+document.addEventListener('click',e=>{
+  const el=e.target.closest('button,a');if(!el)return;const d=el.dataset;
+  if(d.cat){st.cat=d.cat;if(d.cat!=='shoes'&&d.cat!=='all')st.fd='all';render()}
+  else if(d.fd){st.fd=d.fd;if(d.fd!=='all')st.cat='shoes';render()}
+  else if(el.id==='dealChip'){st.deal=!st.deal;render()}
+  else if(el.id==='clear'||el.id==='clearAll'){Object.assign(st,{cat:'all',br:'all',fd:'all',deal:false,q:'',sort:'feat'});$('#q').value='';render()}
+  else if(el.id==='fbtn'){const m=$('#more');const o=!m.classList.contains('open');m.classList.toggle('open',o);el.setAttribute('aria-expanded',o)}
+  else if('deal' in d){e.preventDefault();Object.assign(st,{cat:'all',br:'all',fd:'all',deal:live,q:''});$('#q').value='';render();go($('#shop'))}
+  else if(d.sb){setBrand(d.sb)}
+  else if(d.brand){
+    const b=d.brand;
+    if(P.some(x=>x.b===b))setBrand(b);
+    else{$('#askrow').innerHTML=`<span>${esc(t('inStore',{b}))}</span><a class="btn" href="https://ig.me/m/sendcartel" target="_blank" rel="noopener" data-askb="${esc(b)}">${esc(t('askB',{b}))}</a>`}
+  }
+  else if(d.askitem){const x=byId(d.askitem);copy(t('askItemMsg',{n:x.b+' '+x.n}),()=>{const m=$('#pdMsg');if(m)m.textContent=t('askCopiedI')},()=>{const m=$('#pdMsg');if(m)m.textContent=t('askItemMsg',{n:x.b+' '+x.n})})}
+  else if(d.askb){copy(t('askMsg',{b:d.askb}),()=>{const s=document.createElement('span');s.className='note';s.textContent=t('askCopied');$('#askrow').append(s)},()=>{})}
+  else if(el.id==='resoleBtn'){copy(t('rsMsgT'),()=>{$('#rsMsg').textContent=t('rsCopied')},()=>{$('#rsMsg').textContent=t('rsMsgT')})}
+  else if(d.add){
+    const sz=el.closest('.buy').querySelector('select'),s=sz?sz.value:'';
+    if(sz&&!s){el.textContent=t('pick');el.classList.add('warn');sz.focus();toast(t('pick'));setTimeout(()=>{el.textContent=t('add');el.classList.remove('warn')},1600);return}
+    const f=bag.find(i=>i.id===d.add&&i.s===s);f?f.q++:bag.push({id:d.add,s,q:1});save();bagRender();
+    const x=byId(d.add);toast(t('toastAdd',{n:x.n,s:s?(s==='ask'?'':', '+s):'',c:bag.reduce((a,i)=>a+i.q,0)}));
+    el.textContent=t('added');el.classList.add('done');setTimeout(()=>{el.textContent=t('add');el.classList.remove('done')},1400);
+  }
+  else if(d.q){const k=+d.q,dd=+d.d;bag[k].q+=dd;const gone=bag[k].q<1;if(gone)bag.splice(k,1);save();bagRender(gone?'#closeBag':`[data-q="${k}"][data-d="${dd}"]`)}
+  else if(d.rm){bag.splice(+d.rm,1);save();bagRender('#closeBag')}
+  else if(el.id==='openBag')openBag(true);
+  else if(el.id==='closeBag')openBag(false);
+  else if(el.id==='lang'){lang=lang==='th'?'en':'th';try{localStorage.setItem('sc-lang',lang)}catch(e){}applyLang();$('#lang').focus()}
+  else if(el.id==='copyBtn'){
+    const txt=$('#preview').value;
+    copy(txt,()=>{$('#msg').textContent=t('copied');$('#dmBtn').hidden=false;$('#dmBtn').focus()},()=>{$('#msg').textContent=t('blocked');const f=$('#preview');f.focus();f.select();$('#dmBtn').hidden=false});
+  }
+});
+document.addEventListener('change',e=>{if(e.target.name==='get')bagRender()});
+$('#scrim').addEventListener('click',()=>openBag(false));
+document.addEventListener('keydown',e=>{
+  if(!isOpen)return;
+  if(e.key==='Escape'){openBag(false);return}
+  if(e.key==='Tab'){const f=[...$('#bag').querySelectorAll('button:not([disabled]),a[href]:not([hidden]),input,textarea,select')].filter(n=>n.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+$('#sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
+$('#brandSel').addEventListener('change',e=>{st.br=e.target.value;render()});
+$('#q').addEventListener('input',e=>{st.q=e.target.value;render()});
+/* Researched model details. sz = sizing guidance from brand or major retailer; all fields shown on product pages. */
+const D={
+'sc-veloce-v':{en:"Scarpa's update to its best-selling gym shoe. Up front nothing changed, so the toe still feels like the Veloce fans know. What's new is a reinforced Z-strap you can trim for a personal fit, and a fully redesigned heel that holds the foot better and hooks harder. The sole is 4 mm of Scarpa's S72 rubber with a minimal insert for smearing, plus sticky M50 rubber on the rand and toe. It can be resoled.",th:"รุ่นอัปเดตของรองเท้ายิมขายดีของ Scarpa ปลายเท้ายังเหมือน Veloce เดิม ที่ใหม่คือสาย Z-Strap เสริมความแข็งแรงและตัดปรับให้พอดีเท้าได้ กับส้นที่ออกแบบใหม่ทั้งหมดให้กระชับและเกี่ยวส้นได้ดีขึ้น พื้นยาง S72 หนา 4 มม. เน้นการสเมียร์ ยาง M50 ที่ขอบและปลายเท้า ซ่อมพื้นได้",spec:{Upper:'Microsuede',Midsole:'Flexan (flexible)',Rubber:'S72, 4 mm sole; M50 rand and toe',Closure:'Reinforced, trimmable Z-strap',Profile:'Moderate downturn, slight asymmetry',Best:'Gym climbing and bouldering'},sz:"Scarpa suggests going 0.5–2 sizes under street size depending on fit; try it on the wall."},
+'sc-veloce-v-lv':{en:"The low-volume version of the new Veloce V: a closer fit through the toe box, instep and heel for narrower feet, with the same trimmable Z-strap, redesigned heel and 4 mm S72 sole. Built for indoor climbing and bouldering.",th:"Veloce V รุ่นทรงเตี้ย กระชับขึ้นที่ปลายเท้า หลังเท้า และส้น สำหรับเท้าแคบ สาย Z-Strap ตัดปรับได้ ส้นใหม่ และพื้น S72 หนา 4 มม. เหมือนกัน เหมาะกับยิมและโบลเดอร์",spec:{Upper:'Microsuede',Midsole:'Flexan (flexible)',Rubber:'S72, 4 mm',Closure:'Trimmable Z-strap',Profile:'Moderate downturn, low volume',Best:'Gym climbing and bouldering'},sz:"Scarpa suggests going 0.5–2 sizes under street size depending on fit."},
+'sc-veloce':{en:"Scarpa's indoor-specific shoe, built around comfort for long sessions. A roomier toe box, a 1 mm Flexan midsole and 4 mm of soft S72 rubber make it sensitive and great for smearing on volumes. A medium-tension active rand keeps the shape, the PAF heel improves heel hooks, and the single Z-strap is quick between problems.",th:"รองเท้ายิมของ Scarpa เน้นใส่สบายนาน ปลายเท้ากว้างขึ้น พื้นกลาง Flexan 1 มม. และยาง S72 หนา 4 มม. นิ่ม ไวต่อสัมผัส สเมียร์บนวอลุ่มได้ดี ส้น PAF ช่วยเกี่ยวส้น สาย Z-Strap เดียวใส่ถอดเร็ว",spec:{Upper:'Microsuede',Midsole:'Flexan 1.0 mm',Rubber:'S72, 4 mm',Closure:'Single Z-strap',Profile:'Slight downturn, relaxed fit',Best:'Gym sessions, beginner to intermediate'},sz:"Most climbers size 0.5–1 under street size for comfort, 1–1.5 under for performance."},
+'sc-veloce-wmn':{en:"The women's Veloce, on a last with a slightly narrower heel and a lower-volume instep, with the same S72 rubber, soft build and quick single strap as the original.",th:"Veloce รุ่นผู้หญิง ส้นแคบกว่าและหลังเท้าต่ำกว่า ยาง S72 พื้นนิ่ม และสายรัดเดียวเหมือนรุ่นปกติ",spec:{Upper:'Microsuede',Midsole:'Flexan 1.0 mm',Rubber:'S72, 4 mm',Closure:'Single Z-strap',Profile:"Slight downturn, women's last",Best:'Gym sessions'},sz:"Sizes 35–42; most go 0.5–1 under street size."},
+'sc-instinct-vsr-lv':{en:"A true low-volume Instinct: reduced volume in the toe box and instep and a narrower heel. It keeps the VSR's soft, adaptable feel with a 1 mm Flexan midsole and 3.5 mm of Vibram XS Grip2, plus a rubber toe patch for toe hooks. Strong on steep routes, overhangs and technical boulders.",th:"Instinct ทรงเตี้ยแท้ ปลายเท้าและหลังเท้าต่ำลง ส้นแคบลง ยังนิ่มและปรับตามเท้าได้ พื้นกลาง Flexan 1 มม. ยาง Vibram XS Grip2 หนา 3.5 มม. และแผ่นยางปลายเท้าสำหรับเกี่ยว เหมาะกับผนังชันและโบลเดอร์เทคนิค",spec:{Upper:'Microsuede',Midsole:'Flexan 1.0 mm',Rubber:'Vibram XS Grip2, 3.5 mm',Closure:'Velcro',Profile:'Downturned, asymmetric (FJL last)',Best:'Steep sport and bouldering'},sz:"Fit is snug out of the box and eases after a few sessions; try before you buy."},
+'sc-drago-lv':{en:"The narrowest, lowest-volume shoe in Scarpa's range. Highly downturned and highly asymmetric, with a 1 mm Flexan midsole, 1/3-length Vibram XS Grip2 sole, an SRT rubber toe wrap for toe hooks and smears, and the PAF heel for secure hooks. A favourite for board climbing and comp-style boulders.",th:"รุ่นแคบและทรงเตี้ยที่สุดของ Scarpa โค้งมากและเบี้ยวมาก พื้นกลาง Flexan 1 มม. พื้นยาง Vibram XS Grip2 ยาว 1/3 ยางหุ้มปลายเท้า SRT และส้น PAF เหมาะกับบอร์ดและโบลเดอร์สไตล์แข่ง",spec:{Upper:'Microsuede and leather',Midsole:'Flexan 1.0 mm',Rubber:'Vibram XS Grip2, 3.5 mm (1/3 length)',Closure:'Velcro',Profile:'Highly downturned, highly asymmetric',Best:'Steep boulders, training boards'},sz:"Scarpa suggests 0.5–2 sizes under street size."},
+'sc-drago-xt':{en:"A retuned Drago with a new last, new heel and twin straps. It is slightly stiffer and less asymmetric than the classic Drago, trading a little sensitivity for more edging power and support on small holds, while staying soft enough for steep terrain. Vibram XS Grip2 sole and M50 rubber across the forefoot.",th:"Drago ปรับใหม่ ทรงเท้าใหม่ ส้นใหม่ และสายรัดคู่ แข็งขึ้นเล็กน้อยและเบี้ยวน้อยลง ได้แรงเหยียบขอบเล็กเพิ่มขึ้น แต่ยังนิ่มพอสำหรับผนังชัน พื้น Vibram XS Grip2 และยาง M50 คลุมหน้าเท้า",spec:{Upper:'Microfibre and suede',Midsole:'Flexan 1.0 mm',Rubber:'Vibram XS Grip2, 3.5 mm',Closure:'Twin velcro straps',Profile:'Downturned, slightly less asymmetric',Best:'Steep bouldering and sport'},sz:"Most climbers size 1–1.5 under street size for performance, 0.5–1 for comfort."},
+'si-step':{en:"So iLL's step up from rental shoes, developed with Fred Nicole. A flat, supportive last with a slight toe downturn, a full-length midsole for edging support and a durable microsuede upper. Comfortable fit, stable support, secure 3-strap closure. Colours: Ether Blue, Arctic Lavender, Canyon Blue.",th:"รองเท้าคู่แรกต่อจากรองเท้าเช่าของ So iLL พัฒนากับ Fred Nicole ทรงแบนมั่นคง ปลายเท้าโค้งเล็กน้อย พื้นกลางเต็มความยาวช่วยเหยียบขอบ ใส่สบาย สายรัด 3 เส้น สี Ether Blue, Arctic Lavender, Canyon Blue",spec:{Upper:'Vegan microsuede',Midsole:'Full-length',Rubber:'So iLL rubber',Closure:'Hook-and-loop straps',Profile:'Flat, slight toe downturn',Best:'Beginners and first pairs'},sz:"Try on in store; beginners usually want a comfortable, not painful, fit."},
+'ev-v6':{en:"Redesigned for 2026 with a completely new upper and super-sticky EVO 74 rubber. It shares the Shaman Pro's 1.6 mm injection-moulded midsole with Evolv's Love Bump for downturned power on small features, while a full-length outsole adds stability and an oversized toe patch helps on modern holds. Wide split tongue and single strap. Evolv's pick for climbers moving on from a first pair.",th:"V6 ดีไซน์ใหม่ปี 2026 หน้าใหม่ทั้งหมดและยาง EVO 74 เหนียวมาก พื้นกลาง 1.6 มม. พร้อม Love Bump แบบ Shaman Pro ให้แรงบนโฮลด์เล็ก พื้นยางเต็มความยาวช่วยความมั่นคง แผ่นยางปลายเท้าใหญ่ เหมาะกับคนที่ขยับจากคู่แรก",spec:{Upper:'Synthetic microsuede (vegan)',Midsole:'1.6 mm injection-moulded, Love Bump',Rubber:'EVO 74',Closure:'Single strap, split tongue',Profile:'Downturned',Best:'Progressing climbers, all disciplines'},sz:"Evolv does not size down: street size for pros, +1 for advanced, +2 for beginners."},
+'ft-samba':{en:"adidas turned the Samba into a real climbing shoe. The leather upper and classic three stripes stay; underneath, the flat football sole is replaced by a curved Five Ten Stealth rubber outsole. Limited sizes, and SENDCARTEL can't exchange or return this item, so try it on in store or ask about sizing first.",th:"adidas เปลี่ยน Samba ให้เป็นรองเท้าปีนผาจริง หนังและแถบสามเส้นยังอยู่ แต่พื้นแบนแบบฟุตบอลเปลี่ยนเป็นพื้นยาง Five Ten Stealth แบบโค้ง ไซซ์จำกัด สินค้านี้ไม่รับเปลี่ยนหรือคืน แนะนำลองที่ร้านหรือถามไซซ์ก่อน",spec:{Upper:'Leather',Rubber:'Five Ten Stealth C4',Closure:'Laces',Best:'Gym climbing, style'},sz:"No exchange or return: try in store or DM us about size."},
+'oc-diamond-s':{en:"Ocun's highly asymmetric, downturned bouldering version of the Diamond. Built on the Excentric 2.0 last with a 3D Fit midsole for power transfer, 4 mm of Ocun's CAT Rubber 1.5, and a large 3D-moulded toe patch for precise toe hooks. 100% vegan and handmade in the Czech Republic. Fits normal to slightly wider feet with a medium heel.",th:"Diamond รุ่นโบลเดอร์ของ Ocun เบี้ยวมากและโค้งลง ทรง Excentric 2.0 พื้นกลาง 3D Fit ส่งแรงได้ดี ยาง CAT Rubber 1.5 หนา 4 มม. แผ่นยางปลายเท้าขึ้นรูป 3D สำหรับเกี่ยวปลายเท้า วีแกน 100% ทำมือที่เช็ก เหมาะเท้าปกติถึงกว้างเล็กน้อย",spec:{Upper:'Microfibre (vegan)',Midsole:'3D Fit',Rubber:'CAT Rubber 1.5, 4 mm',Closure:'Velcro',Profile:'Aggressive, highly asymmetric',Best:'Steep bouldering, boards, gym'},sz:"Most climbers find a performance fit 0.5–1 size under street size."},
+'ls-skwama-10':{en:"A 10th-anniversary Skwama in La Sportiva's purple and yellow, handmade in Italy. Underneath it is the Skwama climbers know: aggressive downturn with medium asymmetry, a 0.8 mm LaspoFlex midsole with the P3 system to hold the downturn, 4 mm Vibram XS Grip2, extra rubber over the forefoot for toe hooks and the patented S-Heel for secure heel hooks.",th:"Skwama ฉลอง 10 ปี สีม่วงเหลืองของ La Sportiva ทำมือที่อิตาลี ข้างในคือ Skwama ตัวจริง โค้งมาก เบี้ยวปานกลาง พื้นกลาง LaspoFlex 0.8 มม. ระบบ P3 คงความโค้ง ยาง Vibram XS Grip2 หนา 4 มม. ยางคลุมหน้าเท้าสำหรับเกี่ยวปลาย และส้น S-Heel",spec:{Upper:'Leather and microfibre',Midsole:'0.8 mm LaspoFlex with P3',Rubber:'Vibram XS Grip2, 4 mm',Closure:'Single velcro strap',Profile:'Aggressive downturn, medium asymmetry',Best:'Bouldering and sport, indoor and out'},sz:"La Sportiva suggests 1–2 sizes under street size."},
+'mr-remora':{en:"Mad Rock's newest model for modern indoor bouldering, and its softest, most sensitive performance shoe. Downturned with a thin midsole and a solid toe, built with Mad Rock's compression moulding, a textured toe cap for friction and a 3D Hooking Rim heel.",th:"รุ่นใหม่ของ Mad Rock สำหรับโบลเดอร์ในยิม นิ่มและไวที่สุดในรุ่นสมรรถนะสูงของแบรนด์ โค้งลง พื้นกลางบาง ปลายเท้าแน่น ขึ้นรูปแบบอัด ยางปลายเท้ามีลาย และส้น 3D Hooking Rim",spec:{Midsole:'Thin',Closure:'Velcro',Profile:'Downturned, soft',Best:'Modern indoor bouldering'},sz:"Retail guidance: 0.5–1 under street size for a pro fit, street size for performance."},
+'ft-hiangle-pro':{en:"The competition version of the Hiangle. A seamless, wrap-around Stealth C4 outsole runs 3.5 mm underfoot and thins to about 2.1 mm at the forefoot wrap for feel on volumes. Aggressive downturn, extended toe rubber for toe hooks and an unlined microfibre upper.",th:"Hiangle รุ่นแข่งขัน พื้นยาง Stealth C4 ไร้รอยต่อหุ้มรอบ หนา 3.5 มม. ใต้เท้าและบางลงราว 2.1 มม. ที่หน้าเท้า รู้สึกวอลุ่มได้ดี โค้งมาก ยางปลายเท้ายาวสำหรับเกี่ยว",spec:{Upper:'Unlined microfibre',Rubber:'Stealth C4, 3.5–2.1 mm',Closure:'Velcro',Profile:'Aggressive downturn',Best:'Comp-style bouldering, gym'},sz:"Shop tip: most climbers choose street size or half a size down."},
+'ft-hiangle':{en:"A long-running Five Ten favourite: semi-aggressive downturn, 3.5 mm Stealth C4 rubber, an unlined microfibre upper that holds its shape, and an elastic slipper entry with a hook-and-loop strap. More heel rubber for technical heel hooks. Men's and women's sizes.",th:"รุ่นยอดนิยมของ Five Ten โค้งกึ่งมาก ยาง Stealth C4 หนา 3.5 มม. หน้าไมโครไฟเบอร์ไม่บุ คงรูปดี เข้าเท้าแบบสลิปเปอร์ยางยืดพร้อมสายเวลโคร ยางส้นมากขึ้นสำหรับเกี่ยวส้น มีไซซ์ชายและหญิง",spec:{Upper:'Unlined microfibre',Midsole:'Thermoplastic 0.5 mm + Bontex 1 mm',Rubber:'Stealth C4, 3.5 mm',Closure:'Elastic slipper with velcro strap',Profile:'Semi-aggressive downturn',Best:'Bouldering, sport, gym'},sz:"Shop tip: most climbers choose street size or half a size down."},
+'ft-hiangle-lv':{en:"The low-volume Hiangle, for narrower feet that float in the standard version, with the same Stealth C4 rubber and slipper-plus-strap entry.",th:"Hiangle ทรงเตี้ย สำหรับเท้าแคบที่ใส่รุ่นปกติแล้วหลวม ยาง Stealth C4 และเข้าเท้าแบบสลิปเปอร์พร้อมสายเหมือนเดิม",spec:{Upper:'Unlined microfibre',Rubber:'Stealth C4',Closure:'Elastic slipper with velcro strap',Profile:'Downturned, low volume',Best:'Bouldering, sport, gym'},sz:"Shop tip: most climbers choose street size or half a size down."},
+'te-aruma':{en:"Tenaya's comp-tuned shoe for steep indoor terrain. A split sole lets the forefoot wrap volumes and odd footholds, the TST 130 midsole balances support and feel, and the Draxtor velcro gives independent tension across the shoe. Aggressive downturn, Vibram XS Grip 3.5 mm, and very light at about 217 g per shoe.",th:"รุ่นแข่งของ Tenaya สำหรับผนังชันในยิม พื้นแยกช่วยหน้าเท้าโอบวอลุ่ม พื้นกลาง TST 130 สมดุลระหว่างแรงกับความไว ระบบ Draxtor ปรับความตึงแยกส่วน โค้งมาก ยาง Vibram XS Grip 3.5 มม. เบาราว 217 กรัมต่อข้าง",spec:{Upper:'Synthetic microfibre',Midsole:'TST 130',Rubber:'Vibram XS Grip, 3.5 mm',Closure:'Draxtor velcro',Profile:'Aggressive, split sole',Best:'Steep gym, comp-style'},sz:"Tenaya barely stretches: comfort = street size, performance = half a size down."},
+'bd-method-s':{en:"Black Diamond's soft shoe for steep climbing. A soft midsole and downturned last drive power through the toe, a rubberised toe box and moulded heel make toe and heel hooks feel natural, and Black Label Fuse is BD's stickiest rubber. The knit upper stretches about half a size; the men's version is the higher-volume fit.",th:"รุ่นนิ่มของ Black Diamond สำหรับผนังชัน พื้นกลางนิ่มและทรงโค้งลงส่งแรงที่ปลายเท้า ยางหุ้มปลายและส้นขึ้นรูปช่วยการเกี่ยว ยาง Black Label Fuse เหนียวที่สุดของ BD หน้าผ้าถักยืดราวครึ่งไซซ์",spec:{Upper:'Engineered knit',Midsole:'Soft TPU',Rubber:'Black Label Fuse',Closure:'Single velcro',Profile:'Moderate downturn, high asymmetry',Best:'Steep gym, bouldering, sport'},sz:"Many climbers take their street size."},
+'bd-method-s-w':{en:"The women's Method S on a low-volume, women's-specific last, with the same soft midsole, rubberised toe box, moulded heel and Black Label Fuse rubber for steep climbing.",th:"Method S รุ่นผู้หญิง ทรงเตี้ยเฉพาะเท้าผู้หญิง พื้นกลางนิ่ม ยางหุ้มปลาย ส้นขึ้นรูป และยาง Black Label Fuse เหมือนรุ่นชาย",spec:{Upper:'Engineered knit',Midsole:'Soft TPU',Rubber:'Black Label Fuse',Closure:'Single velcro',Profile:"Moderate downturn, women's low-volume last",Best:'Steep gym, bouldering, sport'},sz:"Many climbers take their street size."},
+'bd-momentum':{en:"A comfortable all-day first shoe. A flat, neutral last and soft flex make it easy to learn footwork, two velcro straps give quick adjustment, and the knit upper is unusually breathable, a real plus in Bangkok's heat. Moulded rubber grips well and lasts.",th:"รองเท้าคู่แรกใส่สบายทั้งวัน ทรงแบนและงอตัวง่าย เหมาะฝึกฟุตเวิร์ก สายเวลโครสองเส้นปรับเร็ว หน้าผ้าถักระบายอากาศดีมาก เหมาะกับอากาศร้อนของกรุงเทพ ยางขึ้นรูปเกาะดีและทน",spec:{Upper:'Engineered knit + microsuede',Rubber:'Moulded Black Label / NeoFriction',Closure:'Two velcro straps',Profile:'Flat, neutral',Best:'Beginners, long gym sessions'},sz:"BD suggests 0.5–1 EU size under street size for all-day comfort."},
+'bd-momentum-w':{en:"The women's Momentum: the same flat, comfortable, breathable build on a women's last, with two velcro straps for quick on and off.",th:"Momentum รุ่นผู้หญิง ทรงแบน ใส่สบาย ระบายอากาศดี บนทรงเท้าผู้หญิง สายเวลโครสองเส้น",spec:{Upper:'Engineered knit + microsuede',Rubber:'Moulded Black Label / NeoFriction',Closure:'Two velcro straps',Profile:'Flat, neutral',Best:'Beginners, long gym sessions'},sz:"BD suggests 0.5–1 EU size under street size for all-day comfort."},
+'te-indalo':{en:"Tenaya's aggressive all-rounder for overhangs, which climbers find much more comfortable than it looks. A split sole gives flex and feel, the adjustable Draxtor velcro tailors the fit, and 3.5 mm Vibram XS Grip handles both micro edges and heel hooks. Classically narrow and low volume, like most Tenayas.",th:"รุ่นโค้งมากใช้ได้หลากหลายของ Tenaya สำหรับผนังชัน ใส่สบายกว่าที่เห็น พื้นแยกให้ความยืดหยุ่น ระบบ Draxtor ปรับความพอดี ยาง Vibram XS Grip 3.5 มม. ทั้งเหยียบขอบเล็กและเกี่ยวส้น ทรงแคบแบบ Tenaya",spec:{Upper:'Microfibre, treated cotton lining',Rubber:'Vibram XS Grip, 3.5 mm',Closure:'Draxtor velcro',Profile:'Aggressive, split sole',Best:'Overhanging sport and bouldering'},sz:"Tenaya barely stretches: comfort = street size, performance = half a size down."},
+'te-oasi':{en:"Tenaya's original aggressive shoe, designed to climb everything from friction slabs to steep boulders. A double midsole (GI 1.8 + TST 150) keeps the downturn for life, a thin 3.5 mm Vibram XS Grip sole adds sensitivity, and the patented Draxtor velcro sets independent tension over the foot.",th:"รุ่นโค้งมากรุ่นแรกของ Tenaya ปีนได้ตั้งแต่ผนังเอียงจนถึงโบลเดอร์ชัน พื้นกลางสองชั้น GI 1.8 + TST 150 คงความโค้งตลอดอายุ ยาง Vibram XS Grip บาง 3.5 มม. ไวต่อสัมผัส ระบบ Draxtor ปรับความตึงแยกส่วน",spec:{Upper:'Microfibre, Lycra tongue',Midsole:'Double: GI 1.8 + TST 150',Rubber:'Vibram XS Grip, 3.5 mm',Closure:'Draxtor velcro',Profile:'Aggressive, high asymmetry',Best:'Bouldering, sport, all angles'},sz:"Tenaya barely stretches: comfort = street size, performance = half a size down."},
+'te-iati':{en:"Builds on the Oasi with more structure and the most toe-box downturn in Tenaya's range. A microfibre and leather upper resists stretch, the double midsole supports edging, and the Draxtor closure fits a wide range of foot shapes. Worn at the top level for sport climbing, from slab to steep.",th:"ต่อยอดจาก Oasi มีโครงมากขึ้น และปลายเท้าโค้งมากที่สุดของ Tenaya หน้าไมโครไฟเบอร์ผสมหนังไม่ยืดมาก พื้นกลางสองชั้นช่วยเหยียบขอบ ระบบ Draxtor พอดีกับเท้าหลายแบบ",spec:{Upper:'Microfibre and leather',Midsole:'Double: GI 1.8 + TST 150',Rubber:'Vibram XS Grip, 3.5 mm',Closure:'Draxtor velcro',Profile:'Downturned, asymmetric',Best:'Sport climbing, all angles'},sz:"Tenaya barely stretches: comfort = street size, performance = half a size down."},
+'te-tanta':{en:"A beginner shoe with performance DNA. Tenaya's M4 technology gives a comfortable heel cup and roomier toe box, the slight downturn helps you learn precise footwork, and the 4 mm recycled rubber sole is durable. Handmade in Spain.",th:"รองเท้ามือใหม่ที่มีดีเอ็นเอรุ่นสมรรถนะสูง เทคโนโลยี M4 ให้ส้นสบายและปลายเท้ากว้างขึ้น โค้งเล็กน้อยช่วยฝึกฟุตเวิร์ก พื้นยางรีไซเคิล 4 มม. ทนทาน ทำมือที่สเปน",spec:{Upper:'Microfibre, cotton lining',Midsole:'2D PLT 10',Rubber:'Recycled rubber, 4 mm',Closure:'Velcro',Profile:'Slight downturn',Best:'Beginners, gym mileage'},sz:"Beginner fit: half a size over street size; comfort: street size."},
+'si-roam-soft':{en:"A soft slipper with no midsole, built on a hand-shaped downturned last by Fred Nicole for the So iLL x On The Roam collection. Made for aggressive overhanging bouldering and sport climbing where toe power and feel matter most. Vibram XS Grip rubber and a heel rand that runs high for secure heel hooks.",th:"สลิปเปอร์นิ่มไม่มีพื้นกลาง บนทรงโค้งที่ Fred Nicole ขึ้นรูปด้วยมือ สำหรับคอลเลกชัน So iLL x On The Roam เหมาะกับโบลเดอร์และสปอร์ตผนังชันที่ต้องการแรงและความไวที่ปลายเท้า ยาง Vibram XS Grip",spec:{Upper:'Unlined vegan microsuede',Midsole:'None (soft)',Rubber:'Vibram XS Grip',Closure:'Slipper',Profile:'Downturned',Best:'Steep bouldering and sport'},sz:"So iLL suggests one size over street size for beginners, street size for advanced."},
+'si-roam-rigid':{en:"The semi-stiff partner to Roam Soft: the same Fred Nicole downturned last with more support. A three-way stretch knit entry with an elastic band, an unlined vegan microsuede upper and Vibram XS Grip. Good edging plus strong heel and toe hooks, and more at home on sport routes.",th:"คู่หูแบบกึ่งแข็งของ Roam Soft ทรงโค้งเดียวกันแต่ซัพพอร์ตมากขึ้น ช่องเข้าเท้าผ้าถักยืดสามทาง หน้าไมโครสเวดวีแกน ยาง Vibram XS Grip เหยียบขอบดี เกี่ยวส้นและปลายเท้าได้ดี",spec:{Upper:'Unlined vegan microsuede, knit entry',Midsole:'Semi-stiff',Rubber:'Vibram XS Grip',Closure:'Slipper',Profile:'Downturned',Best:'All angles, sport routes'},sz:"So iLL suggests one size over street size for beginners, street size for advanced."},
+'si-torque':{en:"So iLL's regular-volume Torque, designed by Fred Nicole for serious bouldering and routes. Balanced through heel, midfoot and forefoot, with an unlined vegan microsuede upper, elastic integrated tongue, a toe shape made for precise footwork and Vibram XS Grip rubber.",th:"Torque ทรงปกติของ So iLL ออกแบบโดย Fred Nicole สำหรับโบลเดอร์และเส้นทางจริงจัง สมดุลทั้งส้น กลางเท้า และหน้าเท้า หน้าไมโครสเวดวีแกน ลิ้นยางยืดในตัว ปลายเท้าแม่นยำ ยาง Vibram XS Grip",spec:{Upper:'Unlined vegan microsuede',Rubber:'Vibram XS Grip',Closure:'Velcro',Profile:'Downturned, moderate asymmetry',Best:'Bouldering and routes'},sz:"So iLL generally suggests your regular street size."},
+'si-torque-lv':{en:"The low-volume Torque: narrower and lower through heel, midfoot and forefoot, with a closer fit across the top of the foot. Same Fred Nicole design, vegan microsuede and Vibram XS Grip.",th:"Torque ทรงเตี้ย แคบและต่ำกว่าทั้งส้น กลางเท้า และหน้าเท้า กระชับหลังเท้า ดีไซน์ Fred Nicole หน้าไมโครสเวดวีแกน และยาง Vibram XS Grip",spec:{Upper:'Unlined vegan microsuede',Rubber:'Vibram XS Grip',Closure:'Velcro',Profile:'Downturned, low volume',Best:'Bouldering and routes'},sz:"So iLL generally suggests your regular street size."},
+'si-torque-av1':{en:"So iLL's newest Torque, built on a third last (AV1) for a different foot shape than the regular and LV versions. Same unlined vegan microsuede upper, elastic tongue and precise toe.",th:"Torque รุ่นใหม่ล่าสุด บนทรงเท้าที่สาม (AV1) สำหรับรูปเท้าที่ต่างจากรุ่นปกติและ LV หน้าไมโครสเวดวีแกน ลิ้นยางยืด และปลายเท้าแม่นยำ",spec:{Upper:'Unlined vegan microsuede',Closure:'Velcro',Profile:'Downturned',Best:'Bouldering and routes'},sz:"Try on against the Torque and Torque LV to compare."},
+'si-stay':{en:"A soft shoe on a hand-shaped downturned last that does well on slab, vertical and big volumes. Thinner rubber gives sensitivity and a large contact patch for smearing, with improved toe rubber for stable toe hooks. Vibram XS Grip, vegan and resoleable.",th:"รองเท้านิ่มบนทรงโค้งที่ขึ้นรูปด้วยมือ ดีบนผนังเอียง ผนังตั้ง และวอลุ่มใหญ่ ยางบางให้ความไวและพื้นที่สัมผัสกว้างสำหรับสเมียร์ ยางปลายเท้าปรับใหม่เกี่ยวมั่นคง ยาง Vibram XS Grip วีแกน",spec:{Upper:'Vegan microsuede',Midsole:'Soft',Rubber:'Vibram XS Grip',Closure:'Velcro',Profile:'Downturned',Best:'Slab, vertical, volumes, overhangs'},sz:"So iLL suggests your regular street size."},
+'si-stay-lv':{en:"The low-volume Stay for narrower feet: soft, downturned and sensitive, with Vibram XS Grip for grip on plastic and rock.",th:"Stay ทรงเตี้ยสำหรับเท้าแคบ นิ่ม โค้งลง ไวต่อสัมผัส ยาง Vibram XS Grip เกาะทั้งยิมและหิน",spec:{Upper:'Vegan microsuede',Midsole:'Soft',Rubber:'Vibram XS Grip',Closure:'Velcro',Profile:'Downturned, low volume',Best:'Bouldering and sport'},sz:"So iLL suggests your regular street size."},
+'si-catch':{en:"Designed with Fred Nicole on a gently sloping last. A one-piece unlined vegan microsuede upper, and a two-part midsole (full-length fibre plus a moulded toe piece) for a comfortable yet rigid shoe that stands well on small edges. Vibram XS Grip rubber.",th:"ออกแบบกับ Fred Nicole บนทรงลาดเล็กน้อย หน้าไมโครสเวดวีแกนชิ้นเดียว พื้นกลางสองส่วน (ไฟเบอร์เต็มความยาว + ชิ้นขึ้นรูปที่ปลายเท้า) ใส่สบายแต่แข็ง ยืนบนขอบเล็กได้ดี ยาง Vibram XS Grip",spec:{Upper:'One-piece vegan microsuede',Midsole:'Two-part: full-length fibre + moulded toe',Rubber:'Vibram XS Grip',Profile:'Gently downturned, supportive',Best:'Technical faces, edging'},sz:"Runs narrow with a deep heel cup; try before you buy."},
+'si-street':{en:"A semi-soft, versatile shoe on a hand-shaped downturned last, at home in the gym or at the crag. The split sole flexes for smears and hooks, a medium-stiff forefoot gives support on technical faces, and custom-moulded heel and toe rands include integrated toe patches.",th:"รองเท้ากึ่งนิ่มใช้ได้หลากหลาย บนทรงโค้งขึ้นรูปด้วยมือ ใช้ได้ทั้งยิมและผาจริง พื้นแยกงอตัวสำหรับสเมียร์และเกี่ยว หน้าเท้าแข็งปานกลางช่วยบนผนังเทคนิค ขอบยางขึ้นรูปพร้อมแผ่นยางปลายเท้า",spec:{Upper:'Vegan microsuede with webbing',Midsole:'Medium-stiff forefoot',Rubber:'Vibram XS Grip',Closure:'Velcro',Profile:'Downturned, split sole',Best:'Gym and crag, intermediate'},sz:"So iLL suggests your regular street size."},
+'si-street-lv':{en:"The low-volume Street: the same downturned, split-sole design in a snugger fit for narrower feet, with a synthetic upper that keeps its shape.",th:"Street ทรงเตี้ย ดีไซน์โค้งลงพื้นแยกแบบเดิม กระชับขึ้นสำหรับเท้าแคบ หน้าสังเคราะห์คงรูป",spec:{Upper:'Synthetic',Closure:'Velcro',Profile:'Downturned, split sole, low volume',Best:'Gym and crag'},sz:"So iLL suggests your regular street size."}
+};
+
+const SPL={Upper:['Upper','หน้ารองเท้า'],Midsole:['Midsole','พื้นกลาง'],Rubber:['Rubber','ยาง'],Closure:['Closure','การรัด'],Profile:['Shape','ทรง'],Best:['Best for','เหมาะกับ']};
+function pdView(){
+  const h=location.hash.slice(1),m=h.match(/^item-([a-z0-9-]+)$/),x=m&&byId(m[1]);
+  const pd=$('#pd'),secs=[$('#top'),...document.querySelectorAll('main > section:not(#pd)')];
+  if(!x){if(!pd.hidden){pd.hidden=true;secs.forEach(n=>n.hidden=false)}return false}
+  secs.forEach(n=>n.hidden=true);pd.hidden=false;
+  const shoe=x.c==='shoes',s=x.s||{},k=x.id.length%tileSeeds.length,sp=sale(x),d=dealOf(x);
+  const photo=x.img?`<img src="img/p/${x.img}.jpg" alt="${esc(x.b+' '+x.n)}"${x.fit?' class="contain"':''}>`:`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#topoTile${k}"/></svg><div aria-hidden="true"><div class="bn wm">${esc(x.b)}</div><span class="cw script">${esc(x.n)}</span></div>`;
+  const bd=badge(x).replace('class="badge"','class="badge"');
+  let price;if(x.p==null)price=`<b class="byDM">${t('byDM')}</b>`;else{price=`<b>${thb(sp)}</b>`;if(sp<x.p)price+=`<s>${thb(x.p)}</s><em>${t('save',{x:thb(x.p-sp)})}</em>`;else if(d&&d[0]==='up')price+=`<em>${t('upBadge',{d:d[1]})}</em>`}
+  const sizes=shoe?`<select aria-label="${t('size')}: ${esc(x.n)}"><option value="" selected disabled>${t('size')}</option><option value="ask">${t('unsure')}</option>${SIZES.map(v=>`<option value="EU ${v}">EU ${v}</option>`).join('')}</select>`:'';
+  const ex=shoe?[s.cl,s.pr,s.vol,s.g].filter(Boolean).map(q=>{const e=EXPL[q][L()];return `<li><b>${esc(e[0])}</b>${esc(e[1])}</li>`}).join(''):'';
+  const dd=D[x.id],desc=dd?dd[lang==='th'?'th':'en']:(lang==='th'?x.th:x.t);
+  const spec=dd?`<div><h3 class="wm" style="font-size:18px;margin:6px 0 8px">${t('specH')}</h3><dl class="spec">${Object.entries(dd.spec).map(([k,v])=>`<dt>${SPL[k][L()]}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`:'';
+  const szTip=dd&&dd.sz?`<p class="fittip" style="font-size:15px"><b>${t('sizeH')}:</b> ${esc(dd.sz)}</p>`:'';
+  const rel=P.filter(y=>y.b===x.b&&y.id!==x.id).slice(0,4);
+  const rel2=rel.length?rel:P.filter(y=>y.c===x.c&&y.id!==x.id).slice(0,4);
+  pd.innerHTML=`<div class="wrap pd"><a class="tap back" href="#shop">← ${t('back')}</a>
+  <div class="grid2"><div class="ph">${photo}${bd}</div>
+  <div class="info"><span class="br">${esc(x.b)}${x.nw?' · '+t('nw'):''}</span><h1>${esc(x.n)}</h1>
+   <div class="price">${price}</div>
+   ${desc?`<p class="lead">${esc(desc)}</p>`:''}
+   ${spec}
+   ${ex?`<div><h3 class="wm" style="font-size:18px;margin:6px 0 8px">${t('aboutH')}</h3><ul class="ex">${ex}</ul><p class="note" style="margin:8px 0 0">${t('genNote')}</p></div>`:''}
+   ${szTip}
+   ${x.ft?`<p class="fittip" style="font-size:15px">${esc(t('fitFT'))}</p>`:''}
+   <div class="buy">${sizes}<button data-add="${x.id}">${t('add')}</button></div>
+   <div class="acts"><a class="btn" href="https://ig.me/m/sendcartel" target="_blank" rel="noopener" data-askitem="${x.id}">${t('askItem')}</a></div>
+   <p class="msg note" id="pdMsg" role="status"></p>
+   <div class="links2">${shoe?`<a class="tap" href="#fitHelp">${t('fitLink')}</a>`:''}<a class="tap" href="https://www.instagram.com/${x.ig}/">${t('seePost')}</a></div>
+   ${shoe?`<p class="note" style="margin:0">${t('fitHelp')}</p>`:''}
+  </div></div>
+  ${rel2.length?`<h2 class="wm">${esc(t('moreFrom',{b:rel.length?x.b:CATS[x.c][L()]}))}</h2><div class="grid">${rel2.map(card).join('')}</div>`:''}</div>`;
+  document.title=x.b+' '+x.n+' · SENDCARTEL';
+  scrollTo(0,0);pd.querySelector('h1').setAttribute('tabindex','-1');pd.querySelector('h1').focus({preventScroll:true});
+  return true;
+}
+function route(){if(pdView())return;document.title='SENDCARTEL Climbing Shop';if(fromHash())render();}
+addEventListener('hashchange',()=>{const wasPd=!$('#pd').hidden;route();if(wasPd&&$('#pd').hidden){const id=location.hash.slice(1);const el=id&&document.getElementById(id);if(el)el.scrollIntoView()}});
+
+/* contour lines like the posts: marching squares over a smooth height field */
+function topoPath(W,H,cell,levels,sd){
+  let sx=sd;const r=()=>(sx=sx*16807%2147483647)/2147483647;
+  const hills=[];for(let i=0;i<5;i++)hills.push([r()*W,r()*H,(.18+r()*.25)*Math.max(W,H),r()<.3?-1:1]);
+  const p1=r()*6,p2=r()*6;
+  const f=(x,y)=>{let v=0;for(const[a,b,s,g]of hills){const dx=(x-a)/s,dy=(y-b)/s;v+=g*Math.exp(-(dx*dx+dy*dy))}return v+.12*Math.sin(x/W*5+p1)*Math.cos(y/H*4+p2)};
+  const nx=Math.ceil(W/cell)+1,ny=Math.ceil(H/cell)+1,F=new Float32Array(nx*ny);
+  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)F[j*nx+i]=f(i*cell,j*cell);
+  let d='';const q=v=>v.toFixed(1);
+  for(let k=1;k<=levels;k++){const Lv=-.6+k*(1.9/levels);
+    for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){
+      const a=F[j*nx+i],b=F[j*nx+i+1],c=F[(j+1)*nx+i+1],e=F[(j+1)*nx+i];
+      const idx=(a>Lv)|((b>Lv)<<1)|((c>Lv)<<2)|((e>Lv)<<3);if(idx===0||idx===15)continue;
+      const x=i*cell,y=j*cell,tt=(p,q2)=>(Lv-p)/(q2-p);
+      const Tp=[x+tt(a,b)*cell,y],R=[x+cell,y+tt(b,c)*cell],B=[x+tt(e,c)*cell,y+cell],Lf=[x,y+tt(a,e)*cell];
+      const seg=(u,v)=>{d+='M'+q(u[0])+' '+q(u[1])+'L'+q(v[0])+' '+q(v[1])};
+      switch(idx){case 1:case 14:seg(Lf,Tp);break;case 2:case 13:seg(Tp,R);break;case 3:case 12:seg(Lf,R);break;case 4:case 11:seg(R,B);break;case 6:case 9:seg(Tp,B);break;case 7:case 8:seg(Lf,B);break;case 5:seg(Lf,Tp);seg(R,B);break;case 10:seg(Tp,R);seg(Lf,B);break}
+    }}
+  return d;
+}
+const topo=$('#topo');let raf1=0;
+const draw=()=>{const W=topo.clientWidth,H=topo.clientHeight;if(!W)return;topo.setAttribute('viewBox',`0 0 ${W} ${H}`);topo.innerHTML=`<path d="${topoPath(W,H,W<600?8:10,W<600?20:26,11)}" fill="none" stroke="var(--topo)" stroke-width=".9"/>`};
+const ro=new ResizeObserver(()=>{cancelAnimationFrame(raf1);raf1=requestAnimationFrame(draw)});ro.observe(topo);
+$('#sprite defs').insertAdjacentHTML('beforeend',tileSeeds.map((sd,k)=>`<symbol id="topoTile${k}" viewBox="0 0 400 500"><path d="${topoPath(400,500,8,20,sd)}" fill="none" stroke="var(--topo)" stroke-width="1"/></symbol>`).join(''));
+
+fromHash();
+applyLang();
+pdView();
+}
+</script>
+</body>
+</html>
